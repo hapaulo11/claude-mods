@@ -9,3 +9,12 @@ Mod Claude Code qui affiche une barre d'avancement au-dessus de la zone de saisi
 ```
 
 Répondre `y` pour ajouter la marketplace, puis choisir la portée « user » pour l'avoir dans toutes les sessions.
+
+## Skills PELION
+
+Le mod ajoute aussi quatre skills, chargés automatiquement quand le sujet arrive :
+
+- `gros-projet` : découpe d'un gros chantier en étapes, relecture par un second agent en lecture seule, deux feux verts avant de coder et avant la mise en ligne.
+- `site-artisan` : méthode pour créer le site vitrine d'un artisan, des infos à demander au client jusqu'aux vérifications finales.
+- `site-ia` : rendre un site facile à recommander par Google et par les assistants IA (données entreprise, `llms.txt`, FAQ, fiche Google).
+- `contrat-ia` : ne jamais garantir un résultat d'IA à 100 % dans un devis ou un contrat, vendre l'installation, la formation et le suivi.
