@@ -20,3 +20,10 @@ Le mod ajoute aussi six skills, chargés automatiquement quand le sujet arrive :
 - `avis-google` : agent qui lit les avis Google, repère les urgences et prépare des brouillons de réponse, sans jamais publier.
 - `ameliorer-skills` : quand Paul corrige un résultat, le skill concerné est mis à jour tout seul (commit sur `main`) pour que la correction serve la prochaine fois.
 - `contrat-ia` : ne jamais garantir un résultat d'IA à 100 % dans un devis ou un contrat, vendre l'installation, la formation et le suivi.
+
+## Skills repris d'autres projets (vérifiés le 29/11/2026)
+
+Copiés tels quels, uniquement des fichiers de texte, sans script ni connexion à un service :
+
+- `threejs-fundamentals`, `threejs-materials`, `threejs-lighting`, `threejs-shaders`, `threejs-performance`, `threejs-react-three-fiber`, `threejs-interaction` : vraie 3D sur le web (fonds de site, visualisations). Source : CloudAI-X/threejs-skills, licence MIT (fichier LICENSE dans chaque dossier).
+- `frontend-design` : direction visuelle des pages. Source : anthropics/claude-plugins-official, licence Apache 2.0 (LICENSE.txt dans le dossier).
