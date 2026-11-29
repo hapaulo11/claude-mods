@@ -12,9 +12,10 @@ Répondre `y` pour ajouter la marketplace, puis choisir la portée « user » po
 
 ## Skills PELION
 
-Le mod ajoute aussi quatre skills, chargés automatiquement quand le sujet arrive :
+Le mod ajoute aussi cinq skills, chargés automatiquement quand le sujet arrive :
 
 - `gros-projet` : découpe d'un gros chantier en étapes, relecture par un second agent en lecture seule, deux feux verts avant de coder et avant la mise en ligne.
 - `site-artisan` : méthode pour créer le site vitrine d'un artisan, des infos à demander au client jusqu'aux vérifications finales.
 - `site-ia` : rendre un site facile à recommander par Google et par les assistants IA (données entreprise, `llms.txt`, FAQ, fiche Google).
+- `avis-google` : agent qui lit les avis Google, repère les urgences et prépare des brouillons de réponse, sans jamais publier.
 - `contrat-ia` : ne jamais garantir un résultat d'IA à 100 % dans un devis ou un contrat, vendre l'installation, la formation et le suivi.
