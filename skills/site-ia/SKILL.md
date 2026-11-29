@@ -38,3 +38,6 @@ Ce que les IA croisent pour décider qui recommander :
 
 ## 7. Vérifier
 Publier d'abord sur un aperçu Vercel, contrôler `/llms.txt` et le JSON-LD, puis demander l'accord de Paul avant la mise en ligne.
+
+## Corrections
+Si Paul corrige un résultat obtenu avec ce skill, appliquer aussi le skill `ameliorer-skills` pour mettre ce fichier à jour.

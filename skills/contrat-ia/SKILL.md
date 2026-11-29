@@ -26,3 +26,6 @@ Une IA peut se tromper. On ne promet donc jamais un résultat juste à 100 %.
 1. Chaque fonction IA du document a une étape de validation humaine ou un moyen simple de corriger.
 2. Aucune promesse de résultat absolu.
 3. Le texte reste un brouillon : Paul le relit et l'envoie lui-même.
+
+## Corrections
+Si Paul corrige un résultat obtenu avec ce skill, appliquer aussi le skill `ameliorer-skills` pour mettre ce fichier à jour.

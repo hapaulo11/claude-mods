@@ -32,3 +32,6 @@ Appliquer le skill `contrat-ia` : on vend l'installation, le réglage et le suiv
 1. D'abord sur 20 avis réels d'une fiche publique, sans rien publier.
 2. Vérifier à la main 5 brouillons et le classement des urgences.
 3. Ensuite seulement, proposer au client.
+
+## Corrections
+Si Paul corrige un résultat obtenu avec ce skill, appliquer aussi le skill `ameliorer-skills` pour mettre ce fichier à jour.

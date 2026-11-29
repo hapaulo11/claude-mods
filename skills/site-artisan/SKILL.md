@@ -39,3 +39,6 @@ Naturels, comme si l'artisan parlait. Pas de tournures « IA », pas de tirets l
 - Aucun lien ni image cassé, formulaire testé.
 - Résumé à Paul : ce qui est fait, ce qui manque (infos à demander au client), puis attendre son accord avant de relier le domaine ou d'envoyer au client.
 - Une fois le site fini, noter ce qui a été appris ici pour améliorer ce skill.
+
+## Corrections
+Si Paul corrige un résultat obtenu avec ce skill, appliquer aussi le skill `ameliorer-skills` pour mettre ce fichier à jour.

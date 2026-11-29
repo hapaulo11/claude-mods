@@ -30,3 +30,6 @@ Pour un petit changement, travailler directement. Cette méthode sert quand il y
 - Résumer à Paul en quelques lignes : ce qui change, ce qui a été vérifié, ce qui reste.
 - **Attendre le second « go » de Paul avant de pousser en production.**
 - Après la mise en ligne, vérifier le site en ligne, pas seulement en local.
+
+## Corrections
+Si Paul corrige un résultat obtenu avec ce skill, appliquer aussi le skill `ameliorer-skills` pour mettre ce fichier à jour.
