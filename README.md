@@ -15,7 +15,8 @@ Répondre `y` pour ajouter la marketplace, puis choisir la portée « user » po
 Le mod ajoute aussi six skills, chargés automatiquement quand le sujet arrive :
 
 - `gros-projet` : découpe d'un gros chantier en étapes, relecture par un second agent en lecture seule, deux feux verts avant de coder et avant la mise en ligne.
-- `site-artisan` : méthode pour créer le site vitrine d'un artisan, des infos à demander au client jusqu'aux vérifications finales.
+- `site-artisan` : méthode pour créer le site vitrine d'un artisan, des infos à demander au client jusqu'aux vérifications finales (avec idées de fond 3D dans `fond-3d.md`).
+- `site-sans-ia` : les 20 tics qui trahissent un site « fait par l'IA » et quoi faire à la place, avec la vérification avant livraison.
 - `site-ia` : rendre un site facile à recommander par Google et par les assistants IA (données entreprise, `llms.txt`, FAQ, fiche Google).
 - `avis-google` : agent qui lit les avis Google, repère les urgences et prépare des brouillons de réponse, sans jamais publier.
 - `ameliorer-skills` : quand Paul corrige un résultat, le skill concerné est mis à jour tout seul (commit sur `main`) pour que la correction serve la prochaine fois.

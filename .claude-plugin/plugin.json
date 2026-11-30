@@ -1,6 +1,6 @@
 {
   "name": "avancement",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Bande d'avancement des étapes, compaction automatique vers 400 000 tokens, et skills PELION (gros projet, site artisan, site recommandé par les IA, avis Google, contrat IA)",
   "types": "./types/index.d.ts",
   "license": "MIT"

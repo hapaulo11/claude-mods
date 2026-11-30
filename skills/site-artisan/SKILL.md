@@ -7,6 +7,7 @@ description: Méthode PELION pour créer ou refaire le site vitrine d'un artisan
 
 ## 1. Avant de coder : les infos du client
 Rassembler, et ne rien inventer : ce qui manque, on le laisse de côté et on le demande à Paul.
+- Point de départ : le lien Google Maps de la fiche du client. On y relève nom, adresse, téléphone, horaires, catégorie, avis réels et photos, puis on fait confirmer chaque info par le client.
 - Nom exact, métier, ville et zone d'intervention (communes réelles).
 - Téléphone, e-mail, adresse si le client en a une (sinon aucune adresse).
 - SIRET et forme juridique (pour les mentions légales).
@@ -27,11 +28,13 @@ Rassembler, et ne rien inventer : ce qui manque, on le laisse de côté et on le
 - Commits signés hapaulo11 (`git config user.name hapaulo11`, e-mail `287089528+hapaulo11@users.noreply.github.com`).
 - Version téléphone dans un bloc `@media (max-width: 700px)`, testée à 390 px de large.
 - Aucune clé ni mot de passe dans le dépôt.
+- Fond 3D seulement si ça raconte le métier : voir `fond-3d.md` dans ce dossier.
 
 ## 4. Référencement (Google et IA)
 Appliquer le skill `site-ia` : balises titre et description, canonique, `sitemap.xml`, `robots.txt`, données entreprise (JSON-LD de type `LocalBusiness` ou plus précis, ex. `Plumber`, `Electrician`, `RoofingContractor`), fichier `llms.txt`, FAQ avec de vraies réponses du client.
 
-## 5. Textes
+## 5. Style et textes
+Appliquer le skill `site-sans-ia` dès le choix du style, puis pour la relecture finale (au plus 2 des 20 tics).
 Naturels, comme si l'artisan parlait. Pas de tournures « IA », pas de tirets longs, pas de superlatifs creux (« leader », « excellence »).
 
 ## 6. Avant de dire que c'est fini
