@@ -30,7 +30,7 @@ Règle générale : **un tic isolé passe, une accumulation trahit.** Au maximum
 20. **L'effet pixel** (texte ou images qui se révèlent en pixels, grain, glitch). Interdit.
 
 ### Typographie
-5. **Un mot en italique dans chaque titre** (« Faites votre métier. *On s'occupe du reste.* »). À la place : titres droits. L'italique une seule fois sur le site au plus.
+5. **Un mot en italique dans chaque titre** (« Faites votre métier. *On s'occupe du reste.* »). À la place : titres droits, avec une touche d'italique par page, bien choisie (le mot qui compte vraiment), jamais dans tous les titres.
 12. **Instrument Serif** (et ses cousines très en vogue : Fraunces, Playfair en titre fin). À la place : une police qui colle au métier du client, choisie pour lui. Pour un artisan, une police sans empattement robuste se lit mieux.
 
 ### Textes
