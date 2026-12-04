@@ -19,12 +19,13 @@ Rassembler, et ne rien inventer : ce qui manque, on le laisse de côté et on le
 - Accueil : ce que fait l'entreprise en une phrase, la zone, un bouton d'appel et un bouton devis visibles tout de suite.
 - Services : une section ou une page par service, avec la ville dans le titre (ex. « Rénovation de salle de bain à Rouen »).
 - Réalisations : photos réelles avant/après.
-- Contact : formulaire (FormSubmit vers l'adresse du client), téléphone cliquable.
+- Contact : formulaire vers l'adresse du client, téléphone cliquable. FormSubmit était en panne en novembre 2026 (lien d'activation qui ne répond pas) : préférer Web3Forms (gratuit, clé à créer par Paul ou le client sur web3forms.com ; cette clé est publique par conception). Si l'envoi échoue, ouvrir la messagerie du visiteur avec la demande, comme sur pelion-vitrine.
 - Mentions légales et page 404.
 - En bas de page : « Site réalisé par PELION » avec un lien vers https://www.pelion-normandie.fr.
 
 ## 3. Technique (comme pelion-vitrine)
-- Site statique simple, hébergé sur Vercel (offre gratuite Hobby), relié à un dépôt GitHub hapaulo11 : chaque push sur `main` met le site à jour.
+- Site statique simple, relié à un dépôt GitHub hapaulo11 : chaque push sur `main` met le site à jour.
+- Hébergement : l'offre gratuite Hobby de Vercel est réservée à un usage personnel ou non commercial (conditions Vercel, section 4). Pour un site client, demander à Paul : Cloudflare Pages (gratuit, 100 sites par compte) ou Vercel Pro (payant). Pendant la maquette, un aperçu Vercel suffit.
 - Commits signés hapaulo11 (`git config user.name hapaulo11`, e-mail `287089528+hapaulo11@users.noreply.github.com`).
 - Version téléphone dans un bloc `@media (max-width: 700px)`, testée à 390 px de large.
 - Aucune clé ni mot de passe dans le dépôt.
@@ -38,7 +39,7 @@ Appliquer le skill `site-sans-ia` dès le choix du style, puis pour la relecture
 Naturels, comme si l'artisan parlait. Pas de tournures « IA », pas de tirets longs, pas de superlatifs creux (« leader », « excellence »).
 
 ## 6. Avant de dire que c'est fini
-- Aperçu Vercel vérifié sur ordinateur et téléphone (capture à 390 px).
+- Aperçu en ligne vérifié sur ordinateur et téléphone (capture à 390 px).
 - Aucun lien ni image cassé, formulaire testé.
 - Résumé à Paul : ce qui est fait, ce qui manque (infos à demander au client), puis attendre son accord avant de relier le domaine ou d'envoyer au client.
 - Une fois le site fini, noter ce qui a été appris ici pour améliorer ce skill.
