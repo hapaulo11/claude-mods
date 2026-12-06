@@ -35,7 +35,7 @@ Rassembler, et ne rien inventer : ce qui manque, on le laisse de côté et on le
 Appliquer le skill `site-ia` : balises titre et description, canonique, `sitemap.xml`, `robots.txt`, données entreprise (JSON-LD de type `LocalBusiness` ou plus précis, ex. `Plumber`, `Electrician`, `RoofingContractor`), fichier `llms.txt`, FAQ avec de vraies réponses du client.
 
 ## 5. Style et textes
-Appliquer les skills `site-sans-ia` et `frontend-design` avant d'écrire la toute première version, même pour une maquette rapide, puis `site-sans-ia` pour la relecture finale (au plus 2 des 20 tics). Une maquette faite « de tête » (surtitres, 01-02-03, bandeau de gros chiffres, tout en cartes, flèches) a été jugée « trop IA » et refusée. Chercher l'idée visuelle dans le métier du client (ex. pour un électricien industriel : un schéma électrique qui sert de fil conducteur).
+Appliquer les skills `site-sans-ia` et `frontend-design` avant d'écrire la toute première version, même pour une maquette rapide, puis `site-sans-ia` pour la relecture finale (au plus 2 des 20 tics). Une maquette faite « de tête » (surtitres, 01-02-03, bandeau de gros chiffres, tout en cartes, flèches) a été jugée « trop IA » et refusée. Paul veut un site classique et haut de gamme, comme celui d'une belle entreprise du secteur : grandes photos, typographie sobre et moderne, beaucoup d'espace, coins légèrement arrondis. Pas de concept graphique original : une page d'accueil construite autour d'un schéma technique a été jugée très moche.
 Naturels, comme si l'artisan parlait. Pas de tournures « IA », pas de tirets longs, pas de superlatifs creux (« leader », « excellence »).
 
 ## 6. Avant de dire que c'est fini
