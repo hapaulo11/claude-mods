@@ -35,6 +35,7 @@ Rassembler, et ne rien inventer : ce qui manque, on le laisse de côté et on le
 Appliquer le skill `site-ia` : balises titre et description, canonique, `sitemap.xml`, `robots.txt`, données entreprise (JSON-LD de type `LocalBusiness` ou plus précis, ex. `Plumber`, `Electrician`, `RoofingContractor`), fichier `llms.txt`, FAQ avec de vraies réponses du client.
 
 ## 5. Style et textes
+Choisir le style avec le client grâce au skill `styles-vitrine` (catalogue des styles et recettes).
 Appliquer le skill `site-sans-ia` dès le choix du style, puis pour la relecture finale (au plus 2 des 20 tics).
 Naturels, comme si l'artisan parlait. Pas de tournures « IA », pas de tirets longs, pas de superlatifs creux (« leader », « excellence »).
 
