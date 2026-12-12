@@ -46,6 +46,7 @@ Référence : vidéo d'un site d'architecture intérieure sur Pinterest (pin.it/
 - **Le principe à retenir** : un seul mouvement continu vers l'avant ; le texte est minimal ; la dernière image est la plus belle (la vue).
 - **Recette avec des photos (le plus courant)** : une section plein écran par pièce, collée à l'écran pendant le défilement ; la photo grossit lentement (`scale` de 1 à 1,15) pour donner l'impression d'avancer, puis laisse place en fondu à la pièce suivante ; le nom de la pièce apparaît puis s'efface. Photos prises du même point de vue « en marchant » pour que l'enchaînement soit naturel.
 - **Recette riche** : une vidéo de visite filmée par le client ou un vidéaste (téléphone sur stabilisateur, ou drone), découpée en images et rejouée au défilement dans un `<canvas>` (même technique que le style 2). Une vraie visite filmée vaut mieux qu'un rendu 3D : c'est une réalisation réelle du client.
+- **Retour de Paul (12/12/2026)** : la démo avec des photos qui zooment et s'enchaînent en fondu ne rend pas l'effet des références. L'effet voulu vient d'un vrai déplacement continu dans un espace modélisé en 3D (ou filmé). À retravailler avec Paul avant de reproposer ce style ; ne pas présenter la version photos comme équivalente.
 - Typo : sans-serif étroite et fine en capitales (ex. Inter Tight, Archivo Narrow), petite police à chasse fixe pour les légendes ; menu minuscule en haut ; dégradé sombre discret derrière les titres pour la lisibilité.
 
 ## Photos (le point qui décide de tout)
