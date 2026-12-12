@@ -41,6 +41,21 @@ Règle générale : **un tic isolé passe, une accumulation trahit.** Au maximum
 
 Et toujours : pas de tirets longs, pas de superlatifs creux (« leader », « excellence », « solutions innovantes »).
 
+## Trop « SaaS » : l'autre défaut à éviter
+Un site vitrine d'artisan ou de commerce ne doit pas ressembler à la page d'un logiciel. Ça fait « startup », pas « entreprise sérieuse ». Signes :
+- Titre centré + sous-titre + deux boutons (« Commencer », « En savoir plus ») sur un fond dégradé ou uni, sans photo.
+- Grille d'avantages avec une icône au trait par case.
+- Bandeau de logos « Ils nous font confiance » en gris, tableau de prix à trois colonnes avec « le plus populaire » au milieu.
+- Captures d'écran, maquettes de tableau de bord, faux terminal ou démonstration de code.
+- Vocabulaire produit : « solution », « plateforme », « fonctionnalités », « optimiser », « booster ».
+- Tout aligné sur la même grille, sections de même hauteur, aucune surprise.
+
+À la place, faire un site de **marque** comme ceux du skill `styles-vitrine` :
+- la photo du métier en grand dès le premier écran (le chantier, l'atelier, le produit, la pièce finie) ;
+- une mise en page éditoriale, comme un magazine : tailles de texte très contrastées, images qui débordent, rythme qui change d'une section à l'autre ;
+- les mots du métier du client, pas ceux du marketing en ligne ;
+- des preuves réelles : réalisations datées et situées, avis Google, années d'expérience, nom des personnes.
+
 ## Ce qui rend un site humain
 - Les photos du client : chantiers, équipe, camion, atelier. Même prises au téléphone, elles battent n'importe quelle illustration.
 - Les mots du client : reprendre ses phrases, son vocabulaire de métier, ses avis Google réels.
@@ -54,7 +69,7 @@ Et toujours : pas de tirets longs, pas de superlatifs creux (« leader », « ex
    grep -noiE "→|&rarr;|✨|✦|instrument serif|<em>|<i>|simple|vrai|\+[0-9]+ ?(clients|projets)|[0-9]+ ?%|border-left|blur\(|reveal|IntersectionObserver" *.html
    ```
    Chaque résultat se regarde à la main : certains sont légitimes.
-3. Capture d'écran ordinateur et téléphone (390 px), regardée en entier, en se demandant : « est-ce qu'on pourrait mettre le logo d'un autre client sans rien changer ? » Si oui, ce n'est pas assez personnel.
+3. Capture d'écran ordinateur et téléphone (390 px), regardée en entier, en se demandant : « est-ce qu'on pourrait mettre le logo d'un autre client sans rien changer ? » Si oui, ce n'est pas assez personnel. Et : « est-ce que ça ressemble à la page d'un logiciel ? » Si oui, revoir avec la partie « Trop SaaS ».
 
 ## Corrections
 Si Paul corrige un résultat obtenu avec ce skill, appliquer aussi le skill `ameliorer-skills` pour mettre ce fichier à jour.
