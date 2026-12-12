@@ -5,7 +5,7 @@ description: Catalogue des styles de sites vitrines que Paul aime, avec la recet
 
 # Styles de sites vitrines
 
-Le but : savoir refaire n'importe quel style qu'un client peut vouloir, au lieu de toujours produire le même site. Chaque style ci-dessous a sa recette. On s'en inspire, on ne copie jamais un site existant (ni son texte, ni ses images, ni son nom).
+Le but : savoir refaire n'importe quel style qu'un client peut vouloir, au lieu de toujours produire le même site. Chaque style ci-dessous a sa recette. Beaucoup d'inspirations sont des vidéos (Pinterest) : regarder toute l'animation, pas seulement la première image (télécharger la vidéo et en extraire des images clés avec `ffmpeg`). On s'en inspire, on ne copie jamais un site existant (ni son texte, ni ses images, ni son nom).
 
 ## Ce que ces sites ont en commun
 - **La photo fait le site.** Grandes photos plein écran, de très bonne qualité, peu de texte. Sans bonnes images, aucun de ces styles ne marche : c'est la première chose à régler avec le client (voir « Photos » plus bas).
@@ -23,23 +23,30 @@ Référence : site d'architecte vu sur Pinterest (pin.it/4JAqpIA1P).
 - Coins légèrement arrondis (12 à 16 px), boutons en pilule avec petite icône.
 - **Attention** : ce style cumule des tics du skill `site-sans-ia` (petits surtitres, cartes, flèches). Il marche grâce aux photos ; avec des photos moyennes, il fait « modèle ». En garder l'esprit (photo + nom géant + fond sombre), alléger le reste.
 
-### 2. « Produit éditorial » (commerce, café, boulangerie, artisan d'un produit)
-Référence : site de café vu sur Pinterest (pin.it/4OtrAM9Sf).
-- **Accueil** : fond uni clair, un seul produit photographié et détouré au centre (un grain de café), qui bouge : les grains tombent dans un verre. Titre géant en serif très grasse, en 3 lignes, à gauche (« WAKE / THE / BEANS »). À droite, un petit bloc : numéro, sous-titre, 2 lignes, un bouton sombre arrondi.
-- **Animation** : le produit réagit au défilement ou tourne en boucle. Recettes possibles, de la plus simple à la plus riche :
-  1. image détourée (PNG/WebP transparent) qui flotte doucement (`@keyframes` translate + rotate de quelques degrés) ;
-  2. courte vidéo en boucle sans son (`<video autoplay muted loop playsinline>`), fond identique à la page ;
-  3. animation liée au défilement : suite d'images dessinées dans un `<canvas>` selon la position de la page (technique « scrollytelling »), ou objet 3D (skills `threejs-*`).
+### 2. « Récit produit au défilement » (commerce, café, boulangerie, caviste, artisan d'un produit)
+Référence : vidéo d'un site de café sur Pinterest (pin.it/4OtrAM9Sf). Ce n'est pas une image fixe : tout le site est une histoire qui avance quand on fait défiler.
+- **Ce qu'on voit, dans l'ordre** :
+  1. Chapitre 1 « Wake the beans » : fond clair, titre géant en serif très grasse à gauche, un grain de café au centre qui s'ouvre et laisse tomber des grains dans une carafe en verre.
+  2. Le café coule de la carafe, la page descend en suivant le filet de café jusqu'au chapitre 2.
+  3. Chapitre 2 « Let it bloom » : une bouilloire verse sur un filtre, le café goutte dans une carafe ; le titre passe à gauche en bas, puis en haut.
+  4. Chapitre 3 « Make time taste better » : un ruban de café tombe en spirale dans une tasse de latte, titre à droite, puis la tasse s'installe à côté d'étiquettes de paquets de café.
+- **Le principe à retenir** : un fil conducteur (le produit, un liquide, un outil) **traverse les sections** et relie chaque chapitre au suivant ; chaque chapitre = un titre court de 2 à 4 mots + une image forte ; les titres changent de côté pour donner du rythme. Le chiffre « 1, 2, 3 » est légitime ici : ce sont de vraies étapes (du grain à la tasse).
+- **Recette avec des images (ce que PELION fera le plus souvent)** :
+  1. Photos détourées du produit (PNG/WebP transparent) placées en couches : premier plan, produit, fond.
+  2. Chaque chapitre est une section haute (150 à 200 vh) dont le contenu reste collé à l'écran (`position: sticky`) ; pendant qu'on défile, on fait bouger les couches (descente, rotation légère, fondu) selon l'avancée dans la section.
+  3. Le passage d'un chapitre à l'autre : l'élément du bas du chapitre 1 (le filet, la carafe) est aussi en haut du chapitre 2, pour que l'œil suive.
+  4. Outil : JavaScript simple (`IntersectionObserver` + position de défilement) ou la bibliothèque GSAP avec ScrollTrigger (gratuite, à vérifier au moment de l'utiliser). Désactiver les mouvements si le visiteur demande moins d'animations.
+- **Recette riche (si le client a une vidéo)** : une vidéo du produit (tournage réel, ou rendu 3D) découpée en images, redessinées dans un `<canvas>` selon le défilement (on « rembobine » en remontant). Prévoir 60 à 150 images WebP légères, chargées progressivement.
 - Typo : serif display très grasse et serrée (ex. DM Serif Display, Bodoni Moda en gras), texte en petite sans-serif.
-- **Attention** : le fond crème est un tic du skill `site-sans-ia`. Le remplacer par la couleur du produit ou de la marque (blanc franc, papier kraft, couleur de l'emballage), sauf si le client le veut.
+- **Attention** : le fond crème est un tic du skill `site-sans-ia`. Le remplacer par la couleur du produit ou de la marque (blanc franc, kraft, couleur de l'emballage), sauf si le client le veut.
 
-### 3. « Galerie plein écran » (architecte d'intérieur, cuisiniste, menuisier, agenceur, immobilier)
-Référence : site d'architecture intérieure vu sur Pinterest (pin.it/30Cuv8zAQ).
-- **Accueil** : la photo d'une pièce occupe tout l'écran, sans cadre. Titre en capitales géantes, sans-serif étroite et fine (ex. Inter Tight, Archivo Narrow), en blanc, à gauche (« THE LIVING / SPACE »), une petite phrase en police à chasse fixe dessous.
-- Menu minuscule en capitales espacées en haut, logo en texte, presque rien d'autre.
-- **Navigation par pièces ou par projets** : chaque écran = une photo + un titre ; on passe à la suivante en défilant (sections de 100vh avec `scroll-snap-type: y mandatory`) ou avec des flèches. Petit repère « 01 / Salon » en haut à gauche (ici la numérotation est utile : c'est une vraie suite).
-- Transition entre photos : fondu ou léger zoom (`transform: scale(1.05)` → `1`), rien de plus.
-- Texte toujours lisible sur la photo : dégradé sombre discret derrière le titre.
+### 3. « Visite pièce par pièce » (architecte d'intérieur, constructeur, cuisiniste, menuisier, agenceur, immobilier)
+Référence : vidéo d'un site d'architecture intérieure sur Pinterest (pin.it/30Cuv8zAQ). Le site est une visite de maison : on avance dans la maison en faisant défiler.
+- **Ce qu'on voit, dans l'ordre** : l'entrée avec le nom « FORMA », puis on avance de pièce en pièce, comme si on marchait : salon (« The living space »), salle à manger, cuisine, chambre principale, chambre côté jardin, salle de bain, et pour finir la grande baie vitrée sur le paysage (« The grand view »). Chaque pièce a son nom en grandes capitales fines, placé à un endroit différent de l'écran (gauche, droite, en bas), et une petite phrase dessous.
+- **Le principe à retenir** : un seul mouvement continu vers l'avant ; le texte est minimal ; la dernière image est la plus belle (la vue).
+- **Recette avec des photos (le plus courant)** : une section plein écran par pièce, collée à l'écran pendant le défilement ; la photo grossit lentement (`scale` de 1 à 1,15) pour donner l'impression d'avancer, puis laisse place en fondu à la pièce suivante ; le nom de la pièce apparaît puis s'efface. Photos prises du même point de vue « en marchant » pour que l'enchaînement soit naturel.
+- **Recette riche** : une vidéo de visite filmée par le client ou un vidéaste (téléphone sur stabilisateur, ou drone), découpée en images et rejouée au défilement dans un `<canvas>` (même technique que le style 2). Une vraie visite filmée vaut mieux qu'un rendu 3D : c'est une réalisation réelle du client.
+- Typo : sans-serif étroite et fine en capitales (ex. Inter Tight, Archivo Narrow), petite police à chasse fixe pour les légendes ; menu minuscule en haut ; dégradé sombre discret derrière les titres pour la lisibilité.
 
 ## Photos (le point qui décide de tout)
 Par ordre de préférence :
@@ -56,7 +63,7 @@ Par ordre de préférence :
 
 ## Ajouter une inspiration au catalogue
 Quand Paul envoie une image ou un lien (Pinterest, capture, site) :
-1. Ouvrir le lien (pour `pin.it`, l'image est dans la balise `og:image` de la page), regarder l'image.
+1. Ouvrir le lien (pour `pin.it`, l'image est dans la balise `og:image` de la page ; si c'est une vidéo, son adresse `.mp4` est dans la page sur `v1.pinimg.com`), regarder l'image, ou les images clés de la vidéo.
 2. Si elle ressemble à un style existant, compléter ce style ; sinon, ajouter un style numéroté avec : nom, métiers adaptés, référence (lien), accueil, suite de page, typo, couleurs, animation, recette technique, points d'attention.
 3. Ne pas enregistrer l'image elle-même dans ce dépôt (il est public et l'image appartient à son auteur) : seulement le lien et la description.
 
