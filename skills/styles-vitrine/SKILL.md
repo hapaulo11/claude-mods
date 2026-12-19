@@ -12,6 +12,8 @@ Le but : savoir refaire n'importe quel style qu'un client peut vouloir, au lieu 
 - **Une typographie énorme** pour le titre d'accueil (le nom ou une phrase de 2 à 4 mots), puis un texte courant petit et sobre.
 - **Peu de couleurs** : une ambiance (sombre chaude, crème, béton), une seule couleur d'accent.
 - **Beaucoup d'espace vide.** Une idée par écran.
+- **La mise en page part des images** : on choisit d'abord les photos, puis on construit chaque section autour d'elles (photo pleine largeur, mosaïque, photo avec carte posée dessus), pas l'inverse.
+- **Animations discrètes au défilement** (retour de Paul, 19/12/2026) : textes et photos qui apparaissent en fondu, zoom très lent sur la photo d'accueil. Toujours un peu, jamais trop ; couper si le visiteur demande moins d'animations.
 
 ## Les styles
 
@@ -48,6 +50,14 @@ Référence : vidéo d'un site d'architecture intérieure sur Pinterest (pin.it/
 - **Recette riche** : une vidéo de visite filmée par le client ou un vidéaste (téléphone sur stabilisateur, ou drone), découpée en images et rejouée au défilement dans un `<canvas>` (même technique que le style 2). Une vraie visite filmée vaut mieux qu'un rendu 3D : c'est une réalisation réelle du client.
 - **Retour de Paul (12/12/2026)** : la démo avec des photos qui zooment et s'enchaînent en fondu ne rend pas l'effet des références. L'effet voulu vient d'un vrai déplacement continu dans un espace modélisé en 3D (ou filmé). À retravailler avec Paul avant de reproposer ce style ; ne pas présenter la version photos comme équivalente.
 - Typo : sans-serif étroite et fine en capitales (ex. Inter Tight, Archivo Narrow), petite police à chasse fixe pour les légendes ; menu minuscule en haut ; dégradé sombre discret derrière les titres pour la lisibilité.
+
+### 4. « Éditorial photo sombre » (service B2B, bâtiment, artisan, architecte, tout métier sans produit à montrer)
+Références : 5 images envoyées par Paul le 19/12/2026 (sites d'architectes et d'architecture intérieure sombres, affiches de voiture de sport avec photos en éventail). Ce n'est pas la police qu'il retient, c'est **la façon dont la page est construite autour des images**.
+- **Accueil** : photo plein écran (de nuit ou au crépuscule, lumières allumées) avec zoom très lent ; titre en capitales fines condensées (ex. Barlow Condensed 200/300) sur 2 lignes ; 2 ou 3 encadrés vitrés avec des chiffres vrais posés en surimpression sur la photo.
+- **Suite** : alternance photo grande + texte court ; une carte vitrée posée sur une photo (montre le produit ou un extrait du livrable) ; rangée de 3 ou 4 photos avec légende courte ; un bandeau photo pleine largeur avec une seule phrase en grand ; contact sur fond photo avec formulaire vitré.
+- **Typo** : capitales fines condensées pour les gros titres, serif élégante (ex. Cormorant Garamond) pour les titres de section, sans-serif sobre (ex. Manrope) pour le texte. Soigner la typo : Paul la remarque.
+- **Couleurs** : fond presque noir chaud, un accent doux (laiton, sable) utilisé très peu. Jamais noir + jaune ou couleur acide.
+- **Marche même pour un service sans réalisation à photographier** : choisir des photos d'ambiance du métier (chantier de nuit, plans, gestes d'artisans) bien éclairées et cohérentes entre elles.
 
 ## Photos (le point qui décide de tout)
 Par ordre de préférence :

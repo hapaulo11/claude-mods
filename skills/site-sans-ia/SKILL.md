@@ -56,6 +56,11 @@ Un site vitrine d'artisan ou de commerce ne doit pas ressembler à la page d'un 
 - les mots du métier du client, pas ceux du marketing en ligne ;
 - des preuves réelles : réalisations datées et situées, avis Google, années d'expérience, nom des personnes.
 
+## Trop « Canva » : retours de Paul (19/12/2026)
+- Noir + une couleur vive (jaune chantier) avec titres tout en capitales : fait « généré par IA ».
+- Fond blanc, intercalaires de couleur, illustrations dessinées en CSS (classeur, dossiers, icônes) : fait « modèle Canva ».
+- Ce qui plaît à la place : de vraies grandes photos qui portent la page, une typo élégante, peu de couleurs (voir `styles-vitrine`, style 4).
+
 ## Ce qui rend un site humain
 - Les photos du client : chantiers, équipe, camion, atelier. Même prises au téléphone, elles battent n'importe quelle illustration.
 - Les mots du client : reprendre ses phrases, son vocabulaire de métier, ses avis Google réels.
