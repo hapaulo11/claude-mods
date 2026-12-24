@@ -36,6 +36,7 @@ Appliquer le skill `site-ia` : balises titre et description, canonique, `sitemap
 
 ## 5. Style et textes
 Choisir le style avec le client grâce au skill `styles-vitrine` (catalogue des styles et recettes).
+Fabriquer la page avec le skill `beau-site` : photos d'abord, une idée propre au client, trois tours de relecture à l'écran.
 Appliquer le skill `site-sans-ia` dès le choix du style, puis pour la relecture finale (au plus 2 des 20 tics).
 Naturels, comme si l'artisan parlait. Pas de tournures « IA », pas de tirets longs, pas de superlatifs creux (« leader », « excellence »).
 
