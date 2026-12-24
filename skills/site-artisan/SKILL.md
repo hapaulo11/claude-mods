@@ -32,7 +32,7 @@ Rassembler, et ne rien inventer : ce qui manque, on le laisse de côté et on le
 - Fond 3D seulement si ça raconte le métier : voir `fond-3d.md` dans ce dossier.
 
 ## 4. Référencement (Google et IA)
-Appliquer le skill `site-ia` : balises titre et description, canonique, `sitemap.xml`, `robots.txt`, données entreprise (JSON-LD de type `LocalBusiness` ou plus précis, ex. `Plumber`, `Electrician`, `RoofingContractor`), fichier `llms.txt`, FAQ avec de vraies réponses du client.
+Appliquer le skill `site-ia` : balises titre et description, canonique, `sitemap.xml`, `robots.txt`, données entreprise (JSON-LD de type `LocalBusiness` ou plus précis, ex. `Plumber`, `Electrician`, `RoofingContractor`), vraies questions et réponses du client. Pas de `llms.txt` ni de bloc `FAQPage`. Après la mise en ligne : skill `suivi-sites`.
 
 ## 5. Style et textes
 Choisir le style avec le client grâce au skill `styles-vitrine` (catalogue des styles et recettes).
