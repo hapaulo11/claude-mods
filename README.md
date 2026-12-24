@@ -17,6 +17,7 @@ Le mod ajoute aussi six skills, chargés automatiquement quand le sujet arrive :
 - `gros-projet` : découpe d'un gros chantier en étapes, relecture par un second agent en lecture seule, deux feux verts avant de coder et avant la mise en ligne.
 - `site-artisan` : méthode pour créer le site vitrine d'un artisan, des infos à demander au client jusqu'aux vérifications finales (avec idées de fond 3D dans `fond-3d.md`).
 - `styles-vitrine` : catalogue des styles de sites vitrines que Paul aime, avec la recette pour refaire chacun, enrichi à chaque nouvelle inspiration.
+- `beau-site` : la méthode pour fabriquer un site beau (photos, idée, réglages précis, téléphone), avec `regarder.cjs`, un script qui fait des captures écran par écran et signale les défauts.
 - `site-sans-ia` : les 20 tics qui trahissent un site « fait par l'IA » et quoi faire à la place, avec la vérification avant livraison.
 - `site-ia` : rendre un site facile à recommander par Google et par les assistants IA (données entreprise, `llms.txt`, FAQ, fiche Google).
 - `avis-google` : agent qui lit les avis Google, repère les urgences et prépare des brouillons de réponse, sans jamais publier.

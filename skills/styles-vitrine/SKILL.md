@@ -55,10 +55,18 @@ Référence : vidéo d'un site d'architecture intérieure sur Pinterest (pin.it/
 Références : 5 images envoyées par Paul le 19/12/2026 (sites d'architectes et d'architecture intérieure sombres, affiches de voiture de sport avec photos en éventail). Ce n'est pas la police qu'il retient, c'est **la façon dont la page est construite autour des images**.
 - **Accueil** : photo plein écran (de nuit ou au crépuscule, lumières allumées) avec zoom très lent ; titre en capitales fines condensées (ex. Barlow Condensed 200/300) sur 2 lignes ; 2 ou 3 encadrés vitrés avec des chiffres vrais posés en surimpression sur la photo.
 - **Suite** : alternance photo grande + texte court ; une carte vitrée posée sur une photo (montre le produit ou un extrait du livrable) ; rangée de 3 ou 4 photos avec légende courte ; un bandeau photo pleine largeur avec une seule phrase en grand ; contact sur fond photo avec formulaire vitré.
-- **Typo** : une seule serif élégante pour tous les titres (ex. Instrument Serif, une ligne en italique pour le rythme), sans-serif sobre (ex. Manrope) pour le texte. Paul a trouvé moches les capitales fines condensées (Barlow Condensed) et le mélange de deux polices de titre (19/12/2026).
+- **Typo** : une seule serif élégante pour tous les titres (à choisir par essai, skill `beau-site`, partie 3 ; une ligne en italique possible pour le rythme), sans-serif sobre (ex. Manrope) pour le texte. Paul a trouvé moches les capitales fines condensées (Barlow Condensed) et le mélange de deux polices de titre (19/12/2026).
 - **Peu de texte** : une phrase sous chaque titre, listes de 3 ou 4 lignes, FAQ de 3 questions. Sur téléphone, rien ne doit se chevaucher : cartes posées sur les photos remises sous la photo, voile plus sombre derrière le texte sur photo.
 - **Couleurs** : fond presque noir chaud, un accent doux (laiton, sable) utilisé très peu. Jamais noir + jaune ou couleur acide.
 - **Marche même pour un service sans réalisation à photographier** : choisir des photos d'ambiance du métier (chantier de nuit, plans, gestes d'artisans) bien éclairées et cohérentes entre elles.
+
+### 5. « L'objet sur son mur de couleur » (tapissier, ébéniste, ferronnier, torréfacteur, fabricant, tout métier avec un bel objet)
+Référence : essai PELION du 24/12/2026 (tapissier inventé). Pas encore validé par Paul.
+- **Accueil** : un grand aplat de couleur profonde comme un mur, une bande plus foncée en bas pour le sol, l'objet détouré en très grand avec son ombre, le titre sur toute la largeur au-dessus. L'objet peut sortir du cadre sur téléphone.
+- **L'idée** : le visiteur change la matière de l'objet (cuir, bois, teinte) avec 3 ou 4 échantillons, et le mur change en même temps. Chaque matière a sa couleur de mur, choisie pour la faire ressortir. La couleur choisie revient dans la partie contact.
+- **Suite** : photos d'ambiance de la même famille, décalées et de tailles différentes, une photo pleine largeur avec une phrase, le déroulé à côté d'une photo haute.
+- **Recette** : une photo sur fond uni suffit, même de taille moyenne. Les autres matières s'obtiennent en recolorant selon la luminosité : une image WebP par matière, environ 100 Ko. Ne proposer que des matières que le client vend.
+- **Attention** : ne pas refaire cette composition pour deux clients voisins.
 
 ## Photos (le point qui décide de tout)
 Par ordre de préférence :
@@ -71,7 +79,7 @@ Par ordre de préférence :
 1. Montrer 2 ou 3 styles de ce catalogue qui collent à son métier, avec une capture.
 2. Lui demander ce qu'il aime et n'aime pas, et s'il a lui-même des sites de référence.
 3. Vérifier qu'on a les photos nécessaires au style choisi avant de commencer.
-4. Construire, puis appliquer le skill `site-sans-ia` pour la relecture : on garde le style voulu par le client, mais aucun chiffre inventé et des textes naturels.
+4. Construire avec le skill `beau-site`, puis appliquer le skill `site-sans-ia` pour la relecture : on garde le style voulu par le client, mais aucun chiffre inventé et des textes naturels.
 
 ## Ajouter une inspiration au catalogue
 Quand Paul envoie une image ou un lien (Pinterest, capture, site) :

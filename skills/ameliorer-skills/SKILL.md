@@ -1,6 +1,6 @@
 ---
 name: ameliorer-skills
-description: À utiliser AUTOMATIQUEMENT dès que Paul corrige, recadre ou refuse un résultat produit avec un skill PELION (gros-projet, site-artisan, site-ia, avis-google, contrat-ia ou un futur skill de ce mod), par exemple « non pas comme ça », « c'est moche », « il manque », « la prochaine fois fais... », « corrige ». Met à jour le skill concerné pour que la correction serve aussi la prochaine fois.
+description: À utiliser AUTOMATIQUEMENT dès que Paul corrige, recadre ou refuse un résultat produit avec un skill PELION (gros-projet, beau-site, site-artisan, site-ia, avis-google, contrat-ia ou un futur skill de ce mod), par exemple « non pas comme ça », « c'est moche », « il manque », « la prochaine fois fais... », « corrige ». Met à jour le skill concerné pour que la correction serve aussi la prochaine fois.
 ---
 
 # Les skills PELION apprennent des corrections de Paul
