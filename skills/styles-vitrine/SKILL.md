@@ -9,9 +9,9 @@ Le but : savoir refaire n'importe quel style qu'un client peut vouloir, au lieu 
 
 ## Ce que ces sites ont en commun
 - **La photo fait le site.** Grandes photos plein écran, de très bonne qualité, peu de texte. Sans bonnes images, aucun de ces styles ne marche : c'est la première chose à régler avec le client (voir « Photos » plus bas).
-- **Une typographie énorme** pour le titre d'accueil (le nom ou une phrase de 2 à 4 mots), puis un texte courant petit et sobre.
+- **Un titre court** posé sur la photo, d'une seule couleur. Il accompagne l'image, il ne la remplace pas (Paul, 27/12/2026 : pas de gros texte partout, pas de titre en deux couleurs).
 - **Peu de couleurs** : une ambiance (sombre chaude, crème, béton), une seule couleur d'accent.
-- **Beaucoup d'espace vide.** Une idée par écran.
+- **Une idée par écran, mais jamais un écran vide** : photo ou matière en fond, pas de grandes zones blanches (Paul, 27/12/2026).
 - **La mise en page part des images** : on choisit d'abord les photos, puis on construit chaque section autour d'elles (photo pleine largeur, mosaïque, photo avec carte posée dessus), pas l'inverse.
 - **Animations discrètes au défilement** (retour de Paul, 19/12/2026) : textes et photos qui apparaissent en fondu, zoom très lent sur la photo d'accueil. Toujours un peu, jamais trop ; couper si le visiteur demande moins d'animations.
 
@@ -40,7 +40,7 @@ Référence : vidéo d'un site de café sur Pinterest (pin.it/4OtrAM9Sf). Ce n'e
   4. Outil : JavaScript simple (`IntersectionObserver` + position de défilement) ou la bibliothèque GSAP avec ScrollTrigger (gratuite, à vérifier au moment de l'utiliser). Désactiver les mouvements si le visiteur demande moins d'animations.
 - **Recette riche (si le client a une vidéo)** : une vidéo du produit (tournage réel, ou rendu 3D) découpée en images, redessinées dans un `<canvas>` selon le défilement (on « rembobine » en remontant). Prévoir 60 à 150 images WebP légères, chargées progressivement.
 - Typo : serif display très grasse et serrée (ex. DM Serif Display, Bodoni Moda en gras), texte en petite sans-serif.
-- **Attention** : le fond crème est un tic du skill `site-sans-ia`. Le remplacer par la couleur du produit ou de la marque (blanc franc, kraft, couleur de l'emballage), sauf si le client le veut.
+- **Attention** : le fond crème est un tic du skill `site-sans-ia`. Le remplacer par la couleur du produit ou de la marque (kraft, couleur de l'emballage) ou une matière en photo, sauf si le client le veut.
 
 ### 3. « Visite pièce par pièce » (architecte d'intérieur, constructeur, cuisiniste, menuisier, agenceur, immobilier)
 Référence : vidéo d'un site d'architecture intérieure sur Pinterest (pin.it/30Cuv8zAQ). Le site est une visite de maison : on avance dans la maison en faisant défiler.
@@ -60,13 +60,15 @@ Références : 5 images envoyées par Paul le 19/12/2026 (sites d'architectes et
 - **Couleurs** : fond presque noir chaud, un accent doux (laiton, sable) utilisé très peu. Jamais noir + jaune ou couleur acide.
 - **Marche même pour un service sans réalisation à photographier** : choisir des photos d'ambiance du métier (chantier de nuit, plans, gestes d'artisans) bien éclairées et cohérentes entre elles.
 
-### 5. « L'objet sur son mur de couleur » (tapissier, ébéniste, ferronnier, torréfacteur, fabricant, tout métier avec un bel objet)
-Référence : essai PELION du 24/12/2026 (tapissier inventé). Pas encore validé par Paul.
-- **Accueil** : un grand aplat de couleur profonde comme un mur, une bande plus foncée en bas pour le sol, l'objet détouré en très grand avec son ombre, le titre sur toute la largeur au-dessus. L'objet peut sortir du cadre sur téléphone.
-- **L'idée** : le visiteur change la matière de l'objet (cuir, bois, teinte) avec 3 ou 4 échantillons, et le mur change en même temps. Chaque matière a sa couleur de mur, choisie pour la faire ressortir. La couleur choisie revient dans la partie contact.
-- **Suite** : photos d'ambiance de la même famille, décalées et de tailles différentes, une photo pleine largeur avec une phrase, le déroulé à côté d'une photo haute.
-- **Recette** : une photo sur fond uni suffit, même de taille moyenne. Les autres matières s'obtiennent en recolorant selon la luminosité : une image WebP par matière, environ 100 Ko. Ne proposer que des matières que le client vend.
-- **Attention** : ne pas refaire cette composition pour deux clients voisins.
+### 5. « Atelier vivant » (artisan, commerce, café, restaurant, fabricant)
+Références : 37 sites de fin 2026, voir `sites-etudies.md` dans le skill `beau-site`. Essais PELION du 27/12/2026 (café et tapissier inventés). Pas encore validé par Paul.
+- **Accueil** : photo du métier plein écran avec zoom lent, titre moyen en bas à gauche, trois infos utiles ou un ruban au pied de l'image.
+- **Suite** : aucun fond blanc ; photos et matières en arrière-plan ; rangées de photos qui avancent ; arches, ronds, cadres penchés, bords en vagues ; parties qui se chevauchent.
+- **L'idée** : une scène qui montre comment c'est fait (siège reconstruit couche par couche, café choisi selon le goût).
+- **Couleurs** : prises dans les photos, chaudes et profondes, avec un clair teinté pour une partie.
+- **Photos nécessaires** : 8 à 12, de la même famille.
+
+**Refusé, ne plus proposer** : « l'objet sur son mur de couleur » (objet détouré sur un aplat, gros texte en deux couleurs). Paul, 27/12/2026 : trop vide, trop simple, moche.
 
 ## Photos (le point qui décide de tout)
 Par ordre de préférence :

@@ -22,7 +22,7 @@ Règle générale : **un tic isolé passe, une accumulation trahit.** Au maximum
 15. **Des pastilles** (petits badges arrondis « Nouveau », « Maquette offerte », tags partout). À la place : l'info dans une phrase normale.
 
 ### Couleurs et effets
-4. **Des fonds crème** (beige, ivoire, #f5f1ea et voisins). À la place : les couleurs du client (logo, camion, vitrine) ou du blanc franc.
+4. **Des fonds crème** (beige, ivoire, #f5f1ea et voisins). À la place : les couleurs du client (logo, camion, vitrine), une photo ou une matière en fond. Pas de grandes zones blanches (Paul, 27/12/2026).
 6. **Des étincelles** (✨ ✦, icônes « magie », scintillements). Interdit.
 10. **Le rond vert** (pastille « disponible » ou « en ligne » qui clignote). Interdit, sauf si une vraie disponibilité est branchée derrière.
 11. **Le halo flou** (grosse lueur ou dégradé flou derrière le titre ou une image). À la place : une vraie photo, ou un fond uni.
@@ -52,7 +52,7 @@ Un site vitrine d'artisan ou de commerce ne doit pas ressembler à la page d'un 
 
 À la place, faire un site de **marque** comme ceux du skill `styles-vitrine` :
 - la photo du métier en grand dès le premier écran (le chantier, l'atelier, le produit, la pièce finie) ;
-- une mise en page éditoriale, comme un magazine : tailles de texte très contrastées, images qui débordent, rythme qui change d'une section à l'autre ;
+- une mise en page éditoriale, comme un magazine : images qui débordent, formes variées, rythme qui change d'une section à l'autre ;
 - les mots du métier du client, pas ceux du marketing en ligne ;
 - des preuves réelles : réalisations datées et situées, avis Google, années d'expérience, nom des personnes.
 

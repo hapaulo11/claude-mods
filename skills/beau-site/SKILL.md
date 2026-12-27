@@ -1,115 +1,115 @@
 ---
 name: beau-site
-description: Méthode pour fabriquer un site vraiment beau, étape par étape, avec des réglages précis (photos, titre, couleurs, espacements, téléphone) et une relecture à l'écran obligatoire. À utiliser à chaque création, refonte ou maquette de site (client, prospect ou PELION), et dès que Paul trouve un site moche, vide, banal, « trop IA » ou « trop SaaS ».
+description: Méthode pour fabriquer un site vitrine riche, vivant et plein de photos, avec ce qui marche dans 37 sites de fin 2026, des morceaux de code prêts et une relecture à l'écran obligatoire. À utiliser à chaque création, refonte ou maquette de site (client, prospect ou PELION), et dès que Paul trouve un site moche, vide, banal, trop simple, « trop IA » ou « trop SaaS ».
 ---
 
 # Faire un beau site
 
-Les autres skills disent quoi éviter (`site-sans-ia`) et quels styles Paul aime (`styles-vitrine`). Celui-ci dit comment fabriquer. L'ordre compte : un site raté l'est presque toujours parce qu'on a écrit le code avant d'avoir regardé les photos, ou parce qu'on a livré sans regarder le résultat.
+Les autres skills disent quoi éviter (`site-sans-ia`) et quels styles Paul aime (`styles-vitrine`). Celui-ci dit comment fabriquer.
 
 Ordre de priorité en cas de désaccord entre skills : la demande de Paul ou du client, puis les retours datés de Paul, puis ce fichier, puis les autres.
 
-## 1. Regarder les photos avant tout
-Réunir toutes les images disponibles sur une planche, l'ouvrir, et noter pour chacune : sujet, lumière, taille réelle en pixels, place possible.
-- **L'image forte** : celle qui occupe le premier écran. Il en faut au moins 1 600 px de large pour du plein écran. Un objet détouré peut venir d'une photo plus petite, si elle couvre la taille affichée.
-- **La famille** : les photos qui ont la même lumière et les mêmes couleurs, 3 à 6 en général. Une belle photo qui jure avec les autres est écartée : trois bonnes valent mieux que cinq dépareillées.
-- **Une photo moyenne** se montre plus petite, recadrée serré sur la matière ou le geste. Une photo floue ou sombre ne se met pas en grand.
-- Si aucune photo n'est assez bonne, le dire à Paul tout de suite et choisir une mise en page qui n'en dépend pas : objet détouré sur un fond de couleur, gros plans de matière, titre immense. Ne pas remplir avec des icônes ou des dessins faits en code.
+Fichiers à ouvrir au bon moment, dans ce dossier :
+- `photos-texte-ordre.md` : placer et cadrer les photos, texte lisible sur image, ordre des blocs par métier. **À lire avant de composer.**
+- `morceaux.md` : code prêt à adapter (ruban, vagues, rangées de photos, parallaxe, scène au défilement).
+- `sites-etudies.md` : les 37 sites regardés, ce qu'on garde et ce qu'on laisse.
+
+## Ce que Paul a refusé (27/12/2026)
+Deux essais faits avec la première version de cette méthode ont été jugés « super moches ». À ne jamais refaire :
+- un gros texte en deux couleurs qui porte la page à la place des photos ;
+- un objet détouré posé sur un aplat de couleur ;
+- des sections blanches, du vide autour de peu de choses ;
+- une seule grande image, puis du texte ;
+- uniquement des rectangles à angles droits ;
+- aucune photo en arrière-plan, aucune animation.
+
+« Sobre » n'est pas un compliment ici. En cas de doute entre trop calme et trop riche, choisir plus riche, puis vérifier que tout reste lisible.
+
+## 1. Réunir les photos
+Il en faut **8 à 12** pour une page d'accueil, regardées ensemble sur une planche : 2 ou 3 grandes (1 600 px de large au moins), 2 ou 3 matières en gros plan (cuir, grains, bois, pierre) pour les fonds, 3 à 6 petites (gestes, détails, gens, produits). Même lumière, mêmes couleurs ; celle qui jure est écartée.
+
+Pas assez de photos : le dire à Paul tout de suite. Pour une maquette, prendre des photos de banque libre et le signaler. Ne pas compenser par du texte géant ou des icônes.
 
 ## 2. Écrire la direction en trois lignes
-1. **Ce qu'on doit ressentir**, avec les mots du métier (« un atelier où on prend le temps », pas « moderne et épuré »).
-2. **L'idée du site**, une seule, qui ne marcherait pas pour un autre métier. Exemples : le visiteur change le cuir du canapé et le mur change avec ; la page suit la journée du four ; les chantiers sont rangés par commune. Si on peut la recopier chez un plombier et chez un avocat, ce n'est pas une idée.
-3. **Ce qu'on refuse** : les deux premières solutions qui viennent en tête pour ce métier, et la composition du dernier site qu'on a fait. Deux clients de PELION ne doivent pas reconnaître la même recette.
+1. **Ce qu'on doit ressentir**, avec les mots du métier.
+2. **L'idée qui explique le métier**, une seule, qui bouge ou se manipule. Exemples : un siège se reconstruit couche par couche quand on descend ; on choisit un tissu et toute la partie change ; une maison dessinée s'agrandit service après service. Si on peut la recopier chez un plombier et chez un avocat, chercher encore.
+3. **Ce qu'on refuse** : la première solution qui vient en tête, et la composition du dernier site qu'on a fait.
 
-## 3. Choisir les réglages sur pièces
-- **Police de titre** : écrire le vrai titre du client dans 6 à 9 polices, sur la vraie couleur de fond, faire une capture et choisir à l'œil. Ne pas prendre celle du site précédent. Une seule police de titre, une seule police de texte sans empattement.
-- **Couleurs** : les prélever dans la photo forte. Une couleur dominante assumée, qui remplit de grandes surfaces jusqu'au bord, un clair, un foncé, un accent rare. La couleur opposée à celle du sujet le fait ressortir (cuir orangé sur vert profond). Pas de noir pur avec une couleur vive.
-- **Tailles de texte**, sur un écran de 1440 px :
+## 3. Choisir les réglages
+- **Fonds** : aucun blanc. Partir des couleurs des photos : un très foncé chaud, un clair teinté, une ou deux couleurs du métier (brique, sang de bœuf, vert bouteille), et des photos en fond. Le clair teinté sert à une partie, pas à toute la page.
+- **Police de titre** : une seule, avec du caractère, choisie en écrivant le vrai titre dans 6 à 9 polices. Jamais celle du site précédent. Une seule police de texte, sans empattement.
 
-| Rôle | Ordinateur | Téléphone (390 px) | Interligne | Espacement des lettres |
-|---|---|---|---|---|
-| Titre d'accueil | 90 à 190 px | 52 à 84 px | 0,9 à 1 | -0,02 à -0,035em |
-| Titre de section | 52 à 90 px | 34 à 46 px | 1 à 1,1 | -0,015em |
-| Petit titre | 23 à 30 px | 22 à 24 px | 1,15 | -0,005em |
-| Texte | 17 à 21 px | 17 à 18 px | 1,5 à 1,55 | 0 |
+| Rôle | Ordinateur | Téléphone (390 px) | Interligne |
+|---|---|---|---|
+| Titre d'accueil | 60 à 105 px, une seule couleur | 42 à 60 px | 0,98 à 1,05 |
+| Titre de section | 44 à 72 px | 32 à 42 px | 1,05 à 1,1 |
+| Petit titre | 22 à 30 px | 21 à 24 px | 1,2 |
+| Texte | 17 à 20 px | 17 à 18 px | 1,5 |
 
-  Le titre d'accueil fait au moins 6 fois la taille du texte. C'est ce contraste qui donne l'allure d'un site de studio ; des titres de 48 px partout font modèle. Les tailles du tableau, plus une petite pour les légendes (15 px minimum) et au besoin une très grande pour un chiffre ou un numéro. Pas de tailles voisines comme 17, 18 et 19 px.
-- **Espaces** : 110 à 180 px entre les sections sur ordinateur, 80 à 100 sur téléphone, mais 10 à 25 px entre un titre et son texte. Ce qui va ensemble est serré, ce qui est séparé l'est franchement.
-- **Marges** : la même marge latérale partout (`clamp(20px, 4vw, 64px)`). Le texte s'y aligne toujours ; les photos, elles, peuvent aller jusqu'au bord de l'écran.
+- **Formes** : deux ou trois par site, reprises partout. Au choix : arche, rond, coins très arrondis, cadre penché, bord en vagues, ruban incliné. Les rectangles droits restent pour les photos plein bord.
+- **Marges** : la même partout pour le texte (`clamp(20px, 4vw, 64px)`) ; les photos vont jusqu'au bord ou dépassent.
 
 ## 4. Composer
-**Le premier écran** est une affiche. Le visiteur y voit un titre de 2 à 6 mots, l'image forte, une phrase, une action, un menu discret de 2 à 4 liens et le téléphone. Si l'idée du site est interactive, ses commandes prennent la place de l'action et restent collées à l'image. Avant de coder, imaginer trois compositions différentes (photo plein écran avec titre posé ; titre sur toute la largeur et objet détouré dessous ; photo coupée au bord et texte dans la marge) et garder la meilleure. Le titre tient exactement dans les marges, sans mot seul à la ligne. Sur un écran bas, le limiter aussi par la hauteur : `font-size: min(9.8vw, 20svh)`.
+**Le premier écran** : une photo ou une vidéo le remplit, bord à bord. Titre en bas à gauche, dans la zone calme, sur un dégradé posé seulement sous le texte. Une phrase, un bouton. Au pied de l'image, quelque chose d'utile : bandeau de trois infos (horaires, zone, délai), ruban qui défile, ou petite carte penchée. Le numéro ou la réservation en haut.
 
-**La suite** change de forme à chaque section. En choisir quatre ou plus, selon le contenu, sans reprendre toujours les mêmes ni le même ordre :
-- une phrase en très grand, dont le début est dans la couleur d'accent et la suite en foncé ;
-- deux photos de tailles différentes, décalées en hauteur, l'une collée au bord de l'écran ;
-- une photo sur toute la largeur avec une seule phrase ;
-- une photo haute d'un côté, une liste avec de fins traits de l'autre ;
-- un aplat de la couleur dominante, pour le contact ;
-- une matière en gros plan sur toute la largeur (grains, bois, cuir) avec un panneau uni posé dessus pour une liste ou des tarifs ;
-- un petit texte dans une seule moitié, à côté de quelque chose de très grand.
+**La suite** : 6 à 9 parties. Vérifier avant de coder que la liste coche tout :
+- une photo **en arrière-plan** dans 2 à 4 parties, en plus de l'accueil ;
+- deux parties de suite n'ont jamais la même forme ni le même fond ;
+- au moins deux chevauchements : ruban à cheval sur deux parties, photo qui dépasse, bord en vagues ;
+- une rangée ou un groupe de photos de tailles différentes ;
+- l'idée du site, en grand, au milieu de la page ;
+- des choses précises à lire : prix, horaires, délais, zone, étapes, questions ;
+- un contact aussi soigné que l'accueil, avec photo.
 
-Garder 6 à 8 écrans sur ordinateur, dont au moins la moitié portés par une photo ou un aplat de couleur : Paul trouve vides les pages trop blanches. Aucune section sans photo, couleur ou très grand texte : une section blanche avec un titre et trois lignes est vide, pas élégante. Un espace vide se voit comme voulu quand quelque chose de grand se trouve à côté.
+L'ordre des parties dépend du métier : voir `photos-texte-ordre.md`.
 
-**Grille** : 12 colonnes, `column-gap: 24px`. Varier les départs (colonne 1, 4, 7, 8), jamais trois colonnes égales sauf pour comparer trois choses semblables.
+**Peu de texte à la fois** : deux ou trois lignes par bloc. Quand il en faut plus, le répartir sur des photos (volets, légendes) au lieu d'un pavé.
 
-**Texte sur photo** : dans la zone calme de l'image, avec un voile dégradé seulement sous le texte. Jamais sur un visage ni sur une zone chargée.
+## 5. Mettre du mouvement
+Toujours trois niveaux, doux et continus :
+1. **Le fond respire** : zoom lent de la photo d'accueil (20 à 25 s), léger décalage des photos de fond au défilement.
+2. **Quelque chose avance tout seul** : ruban, rangées de photos en sens opposés, disque qui tourne, pointillé qui court.
+3. **L'idée du métier** réagit au défilement ou au clic.
 
-**Légendes** : ce qu'on voit, où, ce qui a été fait. Elles donnent du sérieux et remplacent les paragraphes de présentation.
+Le contenu reste visible si l'animation ne part pas. Tout s'arrête avec `prefers-reduced-motion`. Animer seulement `transform` et `opacity`. Une animation qui saccade est retirée. Déjà refusés par Paul : la photo qui se dessine, la visite de pièces en simples fondus, le même effet d'apparition sur chaque bloc.
 
-**Le contenu utile** reste : horaires, zone, déroulé, 3 ou 4 questions que les clients posent. Un beau site qui ne répond à rien ne sert à rien.
+## 6. Finitions
+- `text-wrap: balance` sur les titres, apostrophes courbes, espace insécable avant « : ; ? ! ».
+- Boutons de 48 px de haut au moins, avec les mots de l'action. Bouton choisi lisible aussi quand la souris est dessus.
+- `overflow-x: clip` sur `html` et `body` dès qu'un élément est penché ou dépasse.
+- Photos en WebP, moins de 2 Mo au total pour la page.
+- Champs de formulaire à 16 px au moins, nom du champ au-dessus.
 
-## 5. Soigner les finitions
-- `text-wrap: balance` sur les titres, `pretty` sur le texte. Apostrophes courbes. Espace insécable avant « : ; ? ! » ; trait d'union insécable (`&#8209;`) dans les mots des grands titres.
-- Boutons d'au moins 48 px de haut, avec les mots de l'action (« Envoyer une photo du mien »). Un seul bouton plein par écran.
-- **Détourer** : sur un fond uni, avec Python (Pillow, numpy, scipy), estimer la couleur du fond sur les bords, garder ce qui s'en écarte, boucher les trous, rentrer le bord de 2 px et l'adoucir de 1 px. Contrôler le contour en grand sur la vraie couleur de fond. Contour compliqué (cheveux, feuillage) : garder la photo entière.
-- `height: auto` sur les images qui ont `width` et `height` dans le HTML, sinon elles se déforment.
-- Une ombre sous un objet détouré, sinon il flotte. Pas d'ombre sous les blocs.
-- Un seul arrondi pour tout le site, y compris zéro.
-- **Mouvement** : une arrivée soignée du premier écran (moins de 1,2 s), l'idée du site, et au plus un zoom très lent ou un fondu discret sur les photos. Le contenu reste visible si l'animation ne part pas. Tout s'arrête avec `prefers-reduced-motion`. Une animation qui saccade est retirée.
-- Champs de formulaire à 16 px au moins, avec le nom du champ au-dessus.
+## 7. Composer le téléphone à part
+Photo d'accueil recadrée **en hauteur**, titre en bas, photos de fond gardées, rangées qui défilent gardées. Ce qui s'ouvrait au survol s'ouvre au toucher. Aucune partie ne devient un pavé de texte sur fond uni.
 
-## 6. Composer le téléphone à part
-Ce n'est pas l'ordinateur empilé. Le titre occupe toute la largeur sur 2 ou 3 lignes, l'image forte apparaît dès le premier écran quitte à sortir du cadre, les photos alternent bord gauche et bord droit au lieu d'être toutes de la même largeur, le numéro est accessible en haut.
-
-## 7. Regarder, corriger, recommencer (trois tours au moins)
+## 8. Regarder, corriger, recommencer (trois tours au moins)
 ```bash
 node regarder.cjs <fichier.html ou adresse> <dossier>
 ```
-Le script se trouve dans le dossier de ce skill. Il fait une planche ordinateur, une planche téléphone, le premier écran sur tablette et sur petit portable, et signale les débordements, titres recouverts, textes trop petits, photos floues ou déformées. Il ne juge pas la beauté : **ouvrir les planches et le premier écran en grand**.
+Le script fait une planche ordinateur, une planche téléphone, le premier écran sur tablette et petit portable, et signale débordements, titres recouverts, textes trop petits, photos floues ou déformées. Il ne juge pas la beauté : **ouvrir les planches et le premier écran en grand**. Cliquer aussi sur chaque commande et regarder le résultat.
 
-À chaque tour, écrire les **trois choses les plus laides** de la page, puis les corriger. « C'est bien » n'est pas une réponse au premier tour. Chercher dans cet ordre :
-1. Le premier écran en miniature : est-ce qu'on comprend le métier et est-ce qu'on a envie d'ouvrir ?
-2. Les trous : une section où l'œil ne trouve rien de grand.
-3. Les répétitions : deux sections de suite avec la même forme.
-4. Les alignements : bords qui se ratent de quelques pixels, titre qui dépasse la marge, mot seul à la ligne.
-5. Les photos : sujet coupé, visage caché, zone sans intérêt au centre.
+À chaque tour, écrire les **trois choses les plus laides** et les corriger. Chercher dans cet ordre :
+1. La planche vue de loin : une vignette surtout blanche, unie ou faite de texte est à refaire.
+2. Deux vignettes de suite qui se ressemblent.
+3. Un texte qu'on lit mal sur une photo, un visage ou un sujet coupé.
+4. Uniquement des rectangles à l'écran.
+5. Les alignements, les mots seuls à la ligne.
 6. Le téléphone, avec la même sévérité.
 
-## 8. Noter avant de montrer
-Noter chaque ligne sur 5 en regardant les captures, à côté d'un site du catalogue `styles-vitrine` ou d'un site que le client aime :
+## 9. Noter avant de montrer
+Noter sur 5 en regardant les captures **à côté d'un des sites de `sites-etudies.md`** :
 
 | Critère | 5 sur 5 quand |
 |---|---|
-| Premier écran | on le garderait comme affiche |
-| Photos | une seule famille, bien cadrées, nettes |
-| Titres | la police a du caractère et va avec ce métier |
-| Rythme | chaque écran a une forme différente |
-| Personnalité | impossible d'y mettre le logo d'un autre |
-| Téléphone | il a sa propre composition |
+| Premier écran | la photo donne envie d'y aller, le titre se lit sans effort |
+| Richesse | chaque écran a une photo ou une matière, aucun vide |
+| Formes | on trouve autre chose que des rectangles, avec des chevauchements |
+| Mouvement | la page vit sans qu'on touche à rien, et rien ne gêne la lecture |
+| Idée | impossible d'y mettre le logo d'un autre métier |
+| Téléphone | il a ses propres cadrages |
 
-Une ligne sous 4 : refaire cette partie. Ensuite seulement, relire avec `site-sans-ia`. Donner à Paul le lien, la note la plus basse et pourquoi, et ce qui manque (souvent des photos).
-
-## À quoi s'attendre
-Essai du 24/12/2026 : même demande et mêmes photos, un site fait avec cette méthode, un autre avec les anciens skills seulement. Avec la méthode, le premier écran, les titres et le téléphone étaient plus forts ; l'autre remplissait mieux ses pages et donnait plus d'informations, d'où les règles sur les pages vides et le contenu utile. L'écart entre de bonnes et de mauvaises photos pèse plus que tout le reste.
-
-## Repères tirés de sites regardés de près
-- Fluid Glass (vitrages) : une photo plein écran, une phrase, un petit menu flottant en bas. 0,8 Mo seulement.
-- Arc. (charpente, Sydney) : phrases en deux couleurs, équipe photographiée au travail, presque pas de texte.
-- Streathers Daynes Smith (avocats) : vert profond et jaune pâle, deux photos de tailles très différentes. Un métier sérieux supporte une vraie couleur.
-- Contre-exemple, Litag (construction) : belles photos mais titres en capitales génériques et aucune idée, on l'oublie.
-
-Viser moins de 2 Mo au total : impressionner ne demande pas un site lourd.
+Une ligne sous 4 : refaire cette partie. Ensuite, relire avec `site-sans-ia`. Donner à Paul le lien, la note la plus basse et pourquoi, et ce qui manque. La note est celle de Claude, pas un accord de Paul : tant qu'il n'a pas validé, le dire.
 
 ## Corrections
 Si Paul corrige un résultat obtenu avec ce skill, appliquer aussi le skill `ameliorer-skills` pour mettre ce fichier à jour.

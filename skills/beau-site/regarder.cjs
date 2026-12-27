@@ -38,6 +38,8 @@ function mesurer() {
   const tailles = {};
   const polices = {};
   for (const e of textes) {
+    // Copie décorative d'un ruban qui défile : elle dépasse exprès.
+    const defile = e.closest('[aria-hidden="true"]');
     const s = getComputedStyle(e);
     const t = Math.round(parseFloat(s.fontSize));
     const n = e.textContent.trim().length;
@@ -46,7 +48,7 @@ function mesurer() {
     polices[p] = (polices[p] || 0) + 1;
     const r = e.getBoundingClientRect();
     if (t < 13) alertes.push(`Texte trop petit (${t} px) : « ${extrait(e)} »`);
-    if (r.right > largeur + 2 && getComputedStyle(e).position !== 'fixed')
+    if (!defile && r.right > largeur + 2 && getComputedStyle(e).position !== 'fixed')
       alertes.push(`Texte coupé à droite : « ${extrait(e)} »`);
     if (n > 140 && s.display !== 'inline') {
       const signes = r.width / (parseFloat(s.fontSize) * 0.48);
