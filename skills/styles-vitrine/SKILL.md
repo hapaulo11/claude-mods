@@ -9,9 +9,9 @@ Le but : savoir refaire n'importe quel style qu'un client peut vouloir, au lieu 
 
 ## Ce que ces sites ont en commun
 - **La photo fait le site.** Grandes photos plein écran, de très bonne qualité, peu de texte. Sans bonnes images, aucun de ces styles ne marche : c'est la première chose à régler avec le client (voir « Photos » plus bas).
-- **Une typographie énorme** pour le titre d'accueil (le nom ou une phrase de 2 à 4 mots), puis un texte courant petit et sobre.
+- **Un titre court** posé sur la photo, d'une seule couleur. Il accompagne l'image, il ne la remplace pas (Paul, 27/12/2026 : pas de gros texte partout, pas de titre en deux couleurs).
 - **Peu de couleurs** : une ambiance (sombre chaude, crème, béton), une seule couleur d'accent.
-- **Beaucoup d'espace vide.** Une idée par écran.
+- **Une idée par écran, mais jamais un écran vide** : photo ou matière en fond, pas de grandes zones blanches (Paul, 27/12/2026).
 - **La mise en page part des images** : on choisit d'abord les photos, puis on construit chaque section autour d'elles (photo pleine largeur, mosaïque, photo avec carte posée dessus), pas l'inverse.
 - **Animations discrètes au défilement** (retour de Paul, 19/12/2026) : textes et photos qui apparaissent en fondu, zoom très lent sur la photo d'accueil. Toujours un peu, jamais trop ; couper si le visiteur demande moins d'animations.
 
@@ -26,6 +26,7 @@ Référence : site d'architecte vu sur Pinterest (pin.it/4JAqpIA1P).
 - **Attention** : ce style cumule des tics du skill `site-sans-ia` (petits surtitres, cartes, flèches). Il marche grâce aux photos ; avec des photos moyennes, il fait « modèle ». En garder l'esprit (photo + nom géant + fond sombre), alléger le reste.
 
 ### 2. « Récit produit au défilement » (commerce, café, boulangerie, caviste, artisan d'un produit)
+**Paul, 27/12/2026** : une animation liée au défilement gêne ceux qui veulent juste descendre. Garder le récit et les étapes, mais faire partir l'animation toute seule quand elle est visible (voir `morceaux.md` dans `beau-site`).
 Référence : vidéo d'un site de café sur Pinterest (pin.it/4OtrAM9Sf). Ce n'est pas une image fixe : tout le site est une histoire qui avance quand on fait défiler.
 - **Ce qu'on voit, dans l'ordre** :
   1. Chapitre 1 « Wake the beans » : fond clair, titre géant en serif très grasse à gauche, un grain de café au centre qui s'ouvre et laisse tomber des grains dans une carafe en verre.
@@ -40,7 +41,7 @@ Référence : vidéo d'un site de café sur Pinterest (pin.it/4OtrAM9Sf). Ce n'e
   4. Outil : JavaScript simple (`IntersectionObserver` + position de défilement) ou la bibliothèque GSAP avec ScrollTrigger (gratuite, à vérifier au moment de l'utiliser). Désactiver les mouvements si le visiteur demande moins d'animations.
 - **Recette riche (si le client a une vidéo)** : une vidéo du produit (tournage réel, ou rendu 3D) découpée en images, redessinées dans un `<canvas>` selon le défilement (on « rembobine » en remontant). Prévoir 60 à 150 images WebP légères, chargées progressivement.
 - Typo : serif display très grasse et serrée (ex. DM Serif Display, Bodoni Moda en gras), texte en petite sans-serif.
-- **Attention** : le fond crème est un tic du skill `site-sans-ia`. Le remplacer par la couleur du produit ou de la marque (blanc franc, kraft, couleur de l'emballage), sauf si le client le veut.
+- **Attention** : le fond crème est un tic du skill `site-sans-ia`. Le remplacer par la couleur du produit ou de la marque (kraft, couleur de l'emballage) ou une matière en photo, sauf si le client le veut.
 
 ### 3. « Visite pièce par pièce » (architecte d'intérieur, constructeur, cuisiniste, menuisier, agenceur, immobilier)
 Référence : vidéo d'un site d'architecture intérieure sur Pinterest (pin.it/30Cuv8zAQ). Le site est une visite de maison : on avance dans la maison en faisant défiler.
@@ -55,10 +56,21 @@ Référence : vidéo d'un site d'architecture intérieure sur Pinterest (pin.it/
 Références : 5 images envoyées par Paul le 19/12/2026 (sites d'architectes et d'architecture intérieure sombres, affiches de voiture de sport avec photos en éventail). Ce n'est pas la police qu'il retient, c'est **la façon dont la page est construite autour des images**.
 - **Accueil** : photo plein écran (de nuit ou au crépuscule, lumières allumées) avec zoom très lent ; titre en capitales fines condensées (ex. Barlow Condensed 200/300) sur 2 lignes ; 2 ou 3 encadrés vitrés avec des chiffres vrais posés en surimpression sur la photo.
 - **Suite** : alternance photo grande + texte court ; une carte vitrée posée sur une photo (montre le produit ou un extrait du livrable) ; rangée de 3 ou 4 photos avec légende courte ; un bandeau photo pleine largeur avec une seule phrase en grand ; contact sur fond photo avec formulaire vitré.
-- **Typo** : une seule serif élégante pour tous les titres (ex. Instrument Serif, une ligne en italique pour le rythme), sans-serif sobre (ex. Manrope) pour le texte. Paul a trouvé moches les capitales fines condensées (Barlow Condensed) et le mélange de deux polices de titre (19/12/2026).
+- **Typo** : une seule serif élégante pour tous les titres (à choisir par essai, skill `beau-site`, partie 3 ; une ligne en italique possible pour le rythme), sans-serif sobre (ex. Manrope) pour le texte. Paul a trouvé moches les capitales fines condensées (Barlow Condensed) et le mélange de deux polices de titre (19/12/2026).
 - **Peu de texte** : une phrase sous chaque titre, listes de 3 ou 4 lignes, FAQ de 3 questions. Sur téléphone, rien ne doit se chevaucher : cartes posées sur les photos remises sous la photo, voile plus sombre derrière le texte sur photo.
 - **Couleurs** : fond presque noir chaud, un accent doux (laiton, sable) utilisé très peu. Jamais noir + jaune ou couleur acide.
 - **Marche même pour un service sans réalisation à photographier** : choisir des photos d'ambiance du métier (chantier de nuit, plans, gestes d'artisans) bien éclairées et cohérentes entre elles.
+
+### 5. « Atelier vivant » (artisan, commerce, café, restaurant, fabricant)
+Références : 37 sites de fin 2026, voir `sites-etudies.md` dans le skill `beau-site`. Essais PELION du 27/12/2026 (café et tapissier inventés). Paul, 27/12/2026 : bonne base, « vraiment beaucoup mieux » ; corrections demandées reportées dans `beau-site`, version corrigée jugée « super », avec deux finitions demandées (cadrage des petites photos, bois du fauteuil).
+- **Accueil** : photo du métier plein écran avec zoom lent, titre moyen en bas à gauche, trois infos utiles ou un ruban au pied de l'image.
+- **Suite** : aucun fond blanc ; photos et matières en arrière-plan ; rangées de photos qui avancent ; arches, ronds, cadres penchés, bords en vagues ; parties qui se chevauchent.
+- **L'idée** : une scène qui montre comment c'est fait (fauteuil reconstruit couche par couche jusqu'au fauteuil fini, café choisi selon le goût). Elle part toute seule quand elle est visible, jamais liée au défilement.
+- **Autre métier** : garder les principes de placement et d'incrustation, changer les formes, les dessins et les matières.
+- **Couleurs** : prises dans les photos, chaudes et profondes, avec un clair teinté pour une partie.
+- **Photos nécessaires** : 8 à 12, de la même famille.
+
+**Refusé, ne plus proposer** : « l'objet sur son mur de couleur » (objet détouré sur un aplat, gros texte en deux couleurs). Paul, 27/12/2026 : trop vide, trop simple, moche.
 
 ## Photos (le point qui décide de tout)
 Par ordre de préférence :
@@ -71,7 +83,7 @@ Par ordre de préférence :
 1. Montrer 2 ou 3 styles de ce catalogue qui collent à son métier, avec une capture.
 2. Lui demander ce qu'il aime et n'aime pas, et s'il a lui-même des sites de référence.
 3. Vérifier qu'on a les photos nécessaires au style choisi avant de commencer.
-4. Construire, puis appliquer le skill `site-sans-ia` pour la relecture : on garde le style voulu par le client, mais aucun chiffre inventé et des textes naturels.
+4. Construire avec le skill `beau-site`, puis appliquer le skill `site-sans-ia` pour la relecture : on garde le style voulu par le client, mais aucun chiffre inventé et des textes naturels.
 
 ## Ajouter une inspiration au catalogue
 Quand Paul envoie une image ou un lien (Pinterest, capture, site) :

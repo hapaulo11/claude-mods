@@ -22,16 +22,16 @@ Règle générale : **un tic isolé passe, une accumulation trahit.** Au maximum
 15. **Des pastilles** (petits badges arrondis « Nouveau », « Maquette offerte », tags partout). À la place : l'info dans une phrase normale.
 
 ### Couleurs et effets
-4. **Des fonds crème** (beige, ivoire, #f5f1ea et voisins). À la place : les couleurs du client (logo, camion, vitrine) ou du blanc franc.
+4. **Des fonds crème** (beige, ivoire, #f5f1ea et voisins). À la place : les couleurs du client (logo, camion, vitrine), une photo ou une matière en fond. Pas de grandes zones blanches (Paul, 27/12/2026).
 6. **Des étincelles** (✨ ✦, icônes « magie », scintillements). Interdit.
 10. **Le rond vert** (pastille « disponible » ou « en ligne » qui clignote). Interdit, sauf si une vraie disponibilité est branchée derrière.
 11. **Le halo flou** (grosse lueur ou dégradé flou derrière le titre ou une image). À la place : une vraie photo, ou un fond uni.
-19. **L'apparition au scroll** (les blocs qui glissent ou s'allument quand on descend). À la place : contenu visible tout de suite. Une animation seulement si elle montre quelque chose (un avant/après, un plan qui se construit) et toujours désactivée si le visiteur a demandé moins d'animations (`prefers-reduced-motion`).
+19. **L'apparition au scroll** (les blocs qui glissent ou s'allument quand on descend). À la place : contenu visible tout de suite. Paul accepte un fondu léger ou un zoom très lent sur les photos (19/12/2026), pas le même effet sur chaque bloc. Une animation plus forte seulement si elle montre quelque chose (un avant/après, un plan qui se construit). Toujours désactivée si le visiteur a demandé moins d'animations (`prefers-reduced-motion`).
 20. **L'effet pixel** (texte ou images qui se révèlent en pixels, grain, glitch). Interdit.
 
 ### Typographie
 5. **Un mot en italique dans chaque titre** (« Faites votre métier. *On s'occupe du reste.* »). À la place : titres droits, avec une touche d'italique par page, bien choisie (le mot qui compte vraiment), jamais dans tous les titres.
-12. **Instrument Serif** (et ses cousines très en vogue : Fraunces, Playfair en titre fin). À la place : une police qui colle au métier du client, choisie pour lui. Pour un artisan, une police sans empattement robuste se lit mieux.
+12. **Instrument Serif par habitude** (et ses cousines très en vogue : Fraunces, Playfair en titre fin). Paul aime une serif élégante en titre, mais pas la même sur tous les sites : la choisir en essayant le vrai titre dans plusieurs polices (skill `beau-site`, partie 3). Pour un artisan, une police sans empattement robuste se lit mieux.
 
 ### Textes
 8. **Le mot « simple »** (« simple, rapide, efficace »). À la place : dire concrètement ce qui est simple (« devis en 24 h », « un seul interlocuteur »).
@@ -52,7 +52,7 @@ Un site vitrine d'artisan ou de commerce ne doit pas ressembler à la page d'un 
 
 À la place, faire un site de **marque** comme ceux du skill `styles-vitrine` :
 - la photo du métier en grand dès le premier écran (le chantier, l'atelier, le produit, la pièce finie) ;
-- une mise en page éditoriale, comme un magazine : tailles de texte très contrastées, images qui débordent, rythme qui change d'une section à l'autre ;
+- une mise en page éditoriale, comme un magazine : images qui débordent, formes variées, rythme qui change d'une section à l'autre ;
 - les mots du métier du client, pas ceux du marketing en ligne ;
 - des preuves réelles : réalisations datées et situées, avis Google, années d'expérience, nom des personnes.
 
