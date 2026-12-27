@@ -19,7 +19,10 @@ Limites : la date est celle où le site a été repéré par la galerie Awwwards
 | Café Troebel | 12/12 | vidéo chaude en ouverture, passage en courbe, carte avec prix |
 
 ## Une idée à retenir
-Bílkovi (vin, 25/12) et Humo (10/12) : une bouteille descend toute la page. Hôtel du Tasso (04/11) : les rayures du store du lieu séparent les parties. Bleu & Associés (07/12) : formes du métier dans le fond, ruban. Impasto (26/10) : photo qui grandit au défilement, gestes en gros plan. Vineyard Hotel (07/11) : un geste et du feu en ouverture, réservation dessous. Landgoed Maurik (11/12) : vue aérienne avec nuages, panneaux photo et faits. Noren (27/12), Pistacchio (08/11), Céragrès (28/11), Rechabite (12/11), Eat Out SKG (12/12) : photos généreuses et couleurs du lieu. Kvart (10/12) et Dialed (15/11) : produit en 3D, seulement avec un vrai modèle du produit.
+Bílkovi (vin, 25/12) et Humo (10/12) : une bouteille descend toute la page. Hôtel du Tasso (04/11) : les rayures du store du lieu séparent les parties. Bleu & Associés (07/12) : formes du métier dans le fond, ruban. Impasto (26/10) : photo qui grandit au défilement (l'effet est à laisser, voir les refus de Paul), gestes en gros plan. Vineyard Hotel (07/11) : un geste et du feu en ouverture, réservation dessous. Landgoed Maurik (11/12) : vue aérienne avec nuages, panneaux photo et faits. Noren (27/12), Pistacchio (08/11), Céragrès (28/11), Rechabite (12/11), Eat Out SKG (12/12) : photos généreuses et couleurs du lieu. Kvart (10/12) et Dialed (15/11) : produit en 3D, seulement avec un vrai modèle du produit.
+
+## Comment les torréfacteurs montrent leurs produits (regardés le 27/12/2026)
+Onyx Coffee Lab : vidéo du champ en ouverture, produits photographiés en situation. Terres de Café : le vrai paquet photographié devant un ciel, les infos à côté. Belleville Brûlerie : trois vrais paquets, très grands, sur un rouge franc. Aucun ne dessine ses produits.
 
 ## À ne pas refaire
 - Texte posé sur une photo chargée : Theobroma (16/10), ERA (27/12).

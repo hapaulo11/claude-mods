@@ -60,7 +60,7 @@ function mesurer() {
 
   for (const i of document.querySelectorAll('img')) {
     if (!i.complete || !i.naturalWidth) {
-      if (i.loading !== 'lazy') alertes.push(`Image absente : ${i.getAttribute('src')}`);
+      if (i.loading !== 'lazy' && i.getAttribute('src')) alertes.push(`Image absente : ${i.getAttribute('src')}`);
       continue;
     }
     // Taille avant rotation ou zoom : une image tournée a un cadre plus grand qu'elle.

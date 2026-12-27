@@ -11,7 +11,7 @@ Ordre de priorité en cas de désaccord entre skills : la demande de Paul ou du 
 
 Fichiers à ouvrir au bon moment, dans ce dossier :
 - `photos-texte-ordre.md` : placer et cadrer les photos, texte lisible sur image, ordre des blocs par métier. **À lire avant de composer.**
-- `morceaux.md` : code prêt à adapter (ruban, vagues, rangées de photos, parallaxe, scène au défilement).
+- `morceaux.md` : code prêt à adapter (ruban, vagues, rangées de photos, parallaxe, animation qui part toute seule).
 - `sites-etudies.md` : les 37 sites regardés, ce qu'on garde et ce qu'on laisse.
 
 ## Ce que Paul a refusé (27/12/2026)
@@ -23,6 +23,14 @@ Deux essais faits avec la première version de cette méthode ont été jugés �
 - uniquement des rectangles à angles droits ;
 - aucune photo en arrière-plan, aucune animation.
 
+La deuxième version (photos partout, formes, incrustations) lui a plu : « une base vraiment, vraiment beaucoup mieux ». Il en a retiré quatre choses, à ne pas refaire non plus :
+- **un produit dessiné ou qui fait « généré »** (des paquets de café en dessin). Un produit est toujours une vraie photo. Pas de photo du produit : montrer sa vraie matière en gros plan, ou un vrai modèle 3D réaliste, jamais un dessin ;
+- **une photo découpée en rond et posée en grand** comme une roue : « image découpée sur Canva ». Le rond reste pour les petites photos incrustées ; en grand, la photo va jusqu'aux bords de l'écran ;
+- **une animation liée au défilement** : elle retient ceux qui veulent juste descendre ;
+- **deux parties pleines d'images à la suite**, sans rien entre les deux : lourd.
+
+Ce qu'il a aimé, à garder : le placement des photos et des textes incrustés, les rangées de photos en sens opposés, la quantité de texte, l'animation qui montre ce qu'on ne voit pas.
+
 « Sobre » n'est pas un compliment ici. En cas de doute entre trop calme et trop riche, choisir plus riche, puis vérifier que tout reste lisible.
 
 ## 1. Réunir les photos
@@ -32,7 +40,7 @@ Pas assez de photos : le dire à Paul tout de suite. Pour une maquette, prendre 
 
 ## 2. Écrire la direction en trois lignes
 1. **Ce qu'on doit ressentir**, avec les mots du métier.
-2. **L'idée qui explique le métier**, une seule, qui bouge ou se manipule. Exemples : un siège se reconstruit couche par couche quand on descend ; on choisit un tissu et toute la partie change ; une maison dessinée s'agrandit service après service. Si on peut la recopier chez un plombier et chez un avocat, chercher encore.
+2. **L'idée qui explique le métier**, une seule, qui bouge ou se manipule. Exemples : un fauteuil se refait couche par couche, tout seul, jusqu'au fauteuil fini ; on choisit un tissu et toute la partie change ; une maison dessinée s'agrandit service après service. Si on peut la recopier chez un plombier et chez un avocat, chercher encore. D'un métier à l'autre, on garde les principes (photo en fond, incrustations, chevauchements, rythme) et on change tout le reste : dessins, formes, matières, couleurs. Les vagues et les arches du café n'ont rien à faire chez une entreprise de BTP.
 3. **Ce qu'on refuse** : la première solution qui vient en tête, et la composition du dernier site qu'on a fait.
 
 ## 3. Choisir les réglages
@@ -55,6 +63,7 @@ Pas assez de photos : le dire à Paul tout de suite. Pour une maquette, prendre 
 **La suite** : 6 à 9 parties. Vérifier avant de coder que la liste coche tout :
 - une photo **en arrière-plan** dans 2 à 4 parties, en plus de l'accueil ;
 - deux parties de suite n'ont jamais la même forme ni le même fond ;
+- après une partie pleine d'images (rangées, mosaïque, volets), une partie d'un autre genre : une animation, un texte court sur une matière, des prix, un déroulé. Avec de l'air autour (90 à 160 px sur ordinateur) ;
 - au moins deux chevauchements : ruban à cheval sur deux parties, photo qui dépasse, bord en vagues ;
 - une rangée ou un groupe de photos de tailles différentes ;
 - l'idée du site, en grand, au milieu de la page ;
@@ -68,16 +77,22 @@ L'ordre des parties dépend du métier : voir `photos-texte-ordre.md`.
 ## 5. Mettre du mouvement
 Toujours trois niveaux, doux et continus :
 1. **Le fond respire** : zoom lent de la photo d'accueil (20 à 25 s), léger décalage des photos de fond au défilement.
-2. **Quelque chose avance tout seul** : ruban, rangées de photos en sens opposés, disque qui tourne, pointillé qui court.
-3. **L'idée du métier** réagit au défilement ou au clic.
+2. **Quelque chose avance tout seul** : ruban, rangées de photos en sens opposés, pointillé qui court.
+3. **L'idée du métier** : une animation qui part toute seule, ou un choix au clic. Jamais liée au défilement.
 
-Le contenu reste visible si l'animation ne part pas. Tout s'arrête avec `prefers-reduced-motion`. Animer seulement `transform` et `opacity`. Une animation qui saccade est retirée. Déjà refusés par Paul : la photo qui se dessine, la visite de pièces en simples fondus, le même effet d'apparition sur chaque bloc.
+Règles de l'animation qui explique (Paul, 27/12/2026) :
+- elle démarre quand elle est **entièrement visible** à l'écran, une seule fois, et se met en pause si on s'en va ;
+- 12 à 15 secondes pour 6 ou 7 étapes, soit environ 2 secondes par étape : le temps de lire une phrase courte ;
+- elle **finit toujours sur l'objet terminé**, chez le client si possible, et y reste ;
+- les étapes sont cliquables, avec un bouton pour revoir ; on peut descendre dans la page à tout moment.
+
+Le contenu reste visible si l'animation ne part pas. Tout s'arrête avec `prefers-reduced-motion`. Animer seulement `transform` et `opacity`. Une animation qui saccade est retirée. Déjà refusés par Paul : la photo qui se dessine, la visite de pièces en simples fondus, la scène qui avance avec le défilement, le même effet d'apparition sur chaque bloc.
 
 ## 6. Finitions
 - `text-wrap: balance` sur les titres, apostrophes courbes, espace insécable avant « : ; ? ! ».
 - Boutons de 48 px de haut au moins, avec les mots de l'action. Bouton choisi lisible aussi quand la souris est dessus.
 - `overflow-x: clip` sur `html` et `body` dès qu'un élément est penché ou dépasse.
-- Photos en WebP, moins de 2 Mo au total pour la page.
+- Photos en WebP, moins de 2 Mo au total pour la page, hors vidéo chargée seulement à l'approche.
 - Champs de formulaire à 16 px au moins, nom du champ au-dessus.
 
 ## 7. Composer le téléphone à part

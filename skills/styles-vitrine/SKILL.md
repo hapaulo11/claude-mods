@@ -26,6 +26,7 @@ Référence : site d'architecte vu sur Pinterest (pin.it/4JAqpIA1P).
 - **Attention** : ce style cumule des tics du skill `site-sans-ia` (petits surtitres, cartes, flèches). Il marche grâce aux photos ; avec des photos moyennes, il fait « modèle ». En garder l'esprit (photo + nom géant + fond sombre), alléger le reste.
 
 ### 2. « Récit produit au défilement » (commerce, café, boulangerie, caviste, artisan d'un produit)
+**Paul, 27/12/2026** : une animation liée au défilement gêne ceux qui veulent juste descendre. Garder le récit et les étapes, mais faire partir l'animation toute seule quand elle est visible (voir `morceaux.md` dans `beau-site`).
 Référence : vidéo d'un site de café sur Pinterest (pin.it/4OtrAM9Sf). Ce n'est pas une image fixe : tout le site est une histoire qui avance quand on fait défiler.
 - **Ce qu'on voit, dans l'ordre** :
   1. Chapitre 1 « Wake the beans » : fond clair, titre géant en serif très grasse à gauche, un grain de café au centre qui s'ouvre et laisse tomber des grains dans une carafe en verre.
@@ -61,10 +62,11 @@ Références : 5 images envoyées par Paul le 19/12/2026 (sites d'architectes et
 - **Marche même pour un service sans réalisation à photographier** : choisir des photos d'ambiance du métier (chantier de nuit, plans, gestes d'artisans) bien éclairées et cohérentes entre elles.
 
 ### 5. « Atelier vivant » (artisan, commerce, café, restaurant, fabricant)
-Références : 37 sites de fin 2026, voir `sites-etudies.md` dans le skill `beau-site`. Essais PELION du 27/12/2026 (café et tapissier inventés). Pas encore validé par Paul.
+Références : 37 sites de fin 2026, voir `sites-etudies.md` dans le skill `beau-site`. Essais PELION du 27/12/2026 (café et tapissier inventés). Paul, 27/12/2026 : bonne base, « vraiment beaucoup mieux » ; corrections demandées reportées dans `beau-site`, version corrigée pas encore vue par lui.
 - **Accueil** : photo du métier plein écran avec zoom lent, titre moyen en bas à gauche, trois infos utiles ou un ruban au pied de l'image.
 - **Suite** : aucun fond blanc ; photos et matières en arrière-plan ; rangées de photos qui avancent ; arches, ronds, cadres penchés, bords en vagues ; parties qui se chevauchent.
-- **L'idée** : une scène qui montre comment c'est fait (siège reconstruit couche par couche, café choisi selon le goût).
+- **L'idée** : une scène qui montre comment c'est fait (fauteuil reconstruit couche par couche jusqu'au fauteuil fini, café choisi selon le goût). Elle part toute seule quand elle est visible, jamais liée au défilement.
+- **Autre métier** : garder les principes de placement et d'incrustation, changer les formes, les dessins et les matières.
 - **Couleurs** : prises dans les photos, chaudes et profondes, avec un clair teinté pour une partie.
 - **Photos nécessaires** : 8 à 12, de la même famille.
 

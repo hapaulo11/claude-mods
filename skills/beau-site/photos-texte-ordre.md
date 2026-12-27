@@ -10,6 +10,8 @@
 | Des photos de lumières différentes côte à côte | Une seule famille de couleurs ; rapprocher une photo un peu froide avec `filter: sepia(.2) saturate(1.2)` |
 | La même photo large rétrécie sur téléphone | Un cadrage en hauteur, avec un autre `object-position` ou une autre photo |
 | Une photo de 900 px étirée sur tout l'écran | La garder en petit, ou en fond derrière un voile foncé |
+| Une grande photo découpée en rond, posée sur un aplat | La même photo en plein écran, le texte dans sa zone sombre |
+| Un produit dessiné | Le vrai produit en photo, sinon sa matière en gros plan |
 
 Le sujet regarde ou s'avance **vers** le texte, pas vers le bord. Si la photo n'a pas de place libre, la décaler : photo dans 75 à 85 % de la largeur, bord fondu dans la couleur de fond, texte dans la place gagnée.
 

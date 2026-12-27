@@ -66,20 +66,44 @@ Un volet par service. Ouverture au survol (souris) et au toucher (classe `ouvert
 .volet.ouvert{flex-grow:3.4}
 ```
 
-## Scène collée qui avance avec le défilement
-Pour montrer une fabrication ou une transformation par étapes.
-```css
-.scene{height:420vh}.scene>div{position:sticky;top:0;height:100svh;overflow:hidden}
+## Animation qui explique et part toute seule
+Pour montrer une fabrication ou une transformation par étapes. Une vidéo muette de 13 s, une liste d'étapes cliquables, et une image finale nette posée dessus à la fin. Ne jamais la relier au défilement (refusé par Paul).
+```html
+<div id="film"><video muted playsinline preload="none" poster="img/debut.webp"><source src="img/film.webm" type="video/webm"><source src="img/film.mp4" type="video/mp4"></video><img src="img/fini.webp" alt="Le fauteuil terminé"></div>
+<ol id="pas"><li><button>Les sangles</button></li>…</ol><button id="revoir">Revoir les étapes</button>
 ```
 ```js
-const r=scene.getBoundingClientRect(),avance=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight))); // 0 à 1
+const boite=document.querySelector('#film'),film=boite.querySelector('video'),pas=[...document.querySelectorAll('#pas li')],DEBUT=[0,2.6,4.6]; // seconde où commence chaque étape
+let fini=false,vue=false;
+const etape=t=>pas.forEach((l,i)=>l.classList.toggle('la',i===DEBUT.findLastIndex(d=>t>=d)));
+const termine=()=>{fini=true;etape(1e9);boite.classList.add('fini')};            // montre l'image finale
+const joue=t=>{fini=false;boite.classList.remove('fini');film.currentTime=t;film.play().catch(()=>vue&&termine())};
+const suit=()=>{if(film.paused)return;etape(film.currentTime);requestAnimationFrame(suit)};
+film.onplay=suit;film.onended=termine;
+pas.forEach((l,i)=>l.firstChild.onclick=()=>joue(DEBUT[i]+.02));document.querySelector('#revoir').onclick=()=>joue(0);
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)termine();
+else new IntersectionObserver(e=>{const r=e[0].intersectionRatio;vue=r>=.8;if(vue&&!fini&&film.paused)joue(film.currentTime);else if(r<.25)film.pause()},{threshold:[.25,.8]}).observe(boite);
 ```
-Relier chaque étape à une phrase courte et à une jauge. Prévoir un état final lisible si les animations sont coupées.
+La boîte doit tenir dans l'écran (`max-height:100svh`), sinon elle n'est jamais visible à 80 % et rien ne part. Prévoir une deuxième vidéo en hauteur pour le téléphone.
 
-Pièges rencontrés :
-- en 3D CSS, une opacité inférieure à 1 aplatit la pile : faire un fondu très court, sans transition d'opacité ;
-- `url("…")` dans un attribut `style="…"` casse le code : écrire `&quot;` ;
-- un parent en `overflow:hidden` empêche `position:sticky` : utiliser `overflow:clip`.
+### Fabriquer la vidéo en 3D, gratuitement
+Quand on n'a pas de film du vrai travail (à demander au client d'abord) :
+1. Modèles, matières et lumières libres (CC0) de Poly Haven ; paquet npm `fitout-assets` pour fauteuils, canapés, tissus, sols et murs quand le site est bloqué.
+2. Scène `three`, rendue image par image dans Chromium : l'heure de la scène est donnée par le numéro de l'image, jamais par l'horloge.
+3. Montage : `ffmpeg` en VP9 (crf 35) et H.264 (crf 24, hauteur paire), 24 images par seconde. Compter 1 à 3 Mo par version.
+4. Regarder dix images de près avant de tout calculer : objets qui se traversent, reflets blancs au sol, murs tachés.
+
+Dire au client que c'est une image de synthèse, et ne jamais la présenter comme une de ses réalisations.
+
+## Matière dans une forme, avec petite photo incrustée
+Pour une gamme de produits sans photo de chaque produit. Vraie matière en gros plan dans une arche (une sur deux retournée et décalée de 64 px), petite photo ronde qui dépasse d'un coin, étiquette penchée de 3°.
+```css
+.niche{position:relative;aspect-ratio:.74}
+.matiere{position:absolute;inset:0;overflow:hidden;border-radius:50% 50% 26px 26px/37% 37% 26px 26px} /* 999px écraserait les petits coins */
+.incruste{position:absolute;width:43%;aspect-ratio:1;right:-5%;bottom:-5%;border-radius:50%;overflow:hidden;border:6px solid var(--clair)}
+.etiquette{position:absolute;left:16px;bottom:16px;padding:7px 14px;border-radius:8px;background:var(--clair);rotate:-3deg}
+```
+Sur téléphone, remonter l'étiquette pour qu'elle ne touche pas la petite photo.
 
 ## Changer l'ambiance d'une partie au clic
-Les boutons changent une variable CSS sur la partie (`--tissu`), le fond, l'image et le texte suivent. Bouton choisi : `aria-pressed="true"`, et le style de survol écrit avec `:not([aria-pressed=true])`, sinon le texte disparaît sous la souris.
+Les boutons changent une variable CSS sur la partie (`--tissu`), le fond, l'image et le texte suivent. Bouton choisi : `aria-pressed="true"`, et le style de survol écrit avec `:not([aria-pressed=true])`, sinon le texte disparaît sous la souris. Le plus parlant : changer la matière sur l'objet lui-même (le tissu sur le fauteuil), pas seulement le fond.
