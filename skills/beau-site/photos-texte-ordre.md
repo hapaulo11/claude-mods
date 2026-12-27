@@ -13,6 +13,15 @@
 | Une grande photo découpée en rond, posée sur un aplat | La même photo en plein écran, le texte dans sa zone sombre |
 | Un produit dessiné | Le vrai produit en photo, sinon sa matière en gros plan |
 
+### Petites photos dans un rond ou une arche
+Ne jamais laisser le navigateur couper une photo large dans un rond. Fabriquer un fichier carré par photo :
+1. Repérer le centre et la largeur du sujet (la tasse avec son bord, le visage, l'outil).
+2. Couper un carré centré dessus. Le sujet prend 85 à 90 % du rond : son bord ne touche pas le cadre, et le voisin n'entre pas dedans.
+3. Dans une série, même angle de vue et même taille de sujet partout.
+4. Deux fois la taille affichée si la photo le permet, puis regarder toute la série côte à côte, dans la forme finale.
+
+Un trait ou un pointillé qui relie les photos passe derrière elles, jamais sur l'image ni sur le texte.
+
 Le sujet regarde ou s'avance **vers** le texte, pas vers le bord. Si la photo n'a pas de place libre, la décaler : photo dans 75 à 85 % de la largeur, bord fondu dans la couleur de fond, texte dans la place gagnée.
 
 ```css

@@ -29,6 +29,10 @@ La deuxième version (photos partout, formes, incrustations) lui a plu : « une 
 - **une animation liée au défilement** : elle retient ceux qui veulent juste descendre ;
 - **deux parties pleines d'images à la suite**, sans rien entre les deux : lourd.
 
+Sur la troisième version (« c'est super »), deux défauts de finition, à vérifier à chaque fois :
+- **des petites photos rondes mal cadrées** : tasse coupée ou décentrée. Chaque petite photo est recadrée à la main sur son sujet, entier et centré (voir `photos-texte-ordre.md`) ;
+- **un bois en 3D avec des trous de couleur** : « ça fait mauvaise génération 3D ». Chaque matière d'un objet en 3D est regardée de près avant de calculer l'animation (voir `morceaux.md`).
+
 Ce qu'il a aimé, à garder : le placement des photos et des textes incrustés, les rangées de photos en sens opposés, la quantité de texte, l'animation qui montre ce qu'on ne voit pas.
 
 « Sobre » n'est pas un compliment ici. En cas de doute entre trop calme et trop riche, choisir plus riche, puis vérifier que tout reste lisible.
@@ -107,7 +111,7 @@ Le script fait une planche ordinateur, une planche téléphone, le premier écra
 À chaque tour, écrire les **trois choses les plus laides** et les corriger. Chercher dans cet ordre :
 1. La planche vue de loin : une vignette surtout blanche, unie ou faite de texte est à refaire.
 2. Deux vignettes de suite qui se ressemblent.
-3. Un texte qu'on lit mal sur une photo, un visage ou un sujet coupé.
+3. Un texte qu'on lit mal sur une photo, un visage ou un sujet coupé. Ouvrir chaque petite photo incrustée en grand : sujet entier, centré, rien d'autre qui entre dans le cadre.
 4. Uniquement des rectangles à l'écran.
 5. Les alignements, les mots seuls à la ligne.
 6. Le téléphone, avec la même sévérité.
@@ -119,6 +123,7 @@ Noter sur 5 en regardant les captures **à côté d'un des sites de `sites-etudi
 |---|---|
 | Premier écran | la photo donne envie d'y aller, le titre se lit sans effort |
 | Richesse | chaque écran a une photo ou une matière, aucun vide |
+| Finition | petites photos cadrées une par une, matières 3D sans trou ni tache |
 | Formes | on trouve autre chose que des rectangles, avec des chevauchements |
 | Mouvement | la page vit sans qu'on touche à rien, et rien ne gêne la lecture |
 | Idée | impossible d'y mettre le logo d'un autre métier |

@@ -91,7 +91,12 @@ Quand on n'a pas de film du vrai travail (à demander au client d'abord) :
 1. Modèles, matières et lumières libres (CC0) de Poly Haven ; paquet npm `fitout-assets` pour fauteuils, canapés, tissus, sols et murs quand le site est bloqué.
 2. Scène `three`, rendue image par image dans Chromium : l'heure de la scène est donnée par le numéro de l'image, jamais par l'horloge.
 3. Montage : `ffmpeg` en VP9 (crf 35) et H.264 (crf 24, hauteur paire), 24 images par seconde. Compter 1 à 3 Mo par version.
-4. Regarder dix images de près avant de tout calculer : objets qui se traversent, reflets blancs au sol, murs tachés.
+4. **Contrôler l'objet nu**, sous trois angles et de près, avant de calculer l'animation. Un modèle gratuit est souvent une coque creuse : ce que le tissu cachait n'existe pas, et ça fait des trous.
+   - Derrière les trous, ajouter les vraies pièces du métier : pour un fauteuil, traverses et montants en bois brut, ceinture d'assise, clous. C'est plus juste et plus beau qu'un bouche-trou.
+   - Matière tachée ou presque noire : la remplacer par une vraie texture de bois, veines dans le sens de la pièce, en gardant l'ancienne seulement pour assombrir les creux.
+   - Pièces glissées dessous un peu en retrait, sinon elles percent par endroits.
+   - Le geste doit être juste : des sangles se croisent une fois dessus, une fois dessous.
+5. Regarder ensuite dix images de l'animation : objets qui se traversent, reflets blancs au sol, murs tachés.
 
 Dire au client que c'est une image de synthèse, et ne jamais la présenter comme une de ses réalisations.
 

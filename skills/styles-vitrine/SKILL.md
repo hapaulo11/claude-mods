@@ -62,7 +62,7 @@ Références : 5 images envoyées par Paul le 19/12/2026 (sites d'architectes et
 - **Marche même pour un service sans réalisation à photographier** : choisir des photos d'ambiance du métier (chantier de nuit, plans, gestes d'artisans) bien éclairées et cohérentes entre elles.
 
 ### 5. « Atelier vivant » (artisan, commerce, café, restaurant, fabricant)
-Références : 37 sites de fin 2026, voir `sites-etudies.md` dans le skill `beau-site`. Essais PELION du 27/12/2026 (café et tapissier inventés). Paul, 27/12/2026 : bonne base, « vraiment beaucoup mieux » ; corrections demandées reportées dans `beau-site`, version corrigée pas encore vue par lui.
+Références : 37 sites de fin 2026, voir `sites-etudies.md` dans le skill `beau-site`. Essais PELION du 27/12/2026 (café et tapissier inventés). Paul, 27/12/2026 : bonne base, « vraiment beaucoup mieux » ; corrections demandées reportées dans `beau-site`, version corrigée jugée « super », avec deux finitions demandées (cadrage des petites photos, bois du fauteuil).
 - **Accueil** : photo du métier plein écran avec zoom lent, titre moyen en bas à gauche, trois infos utiles ou un ruban au pied de l'image.
 - **Suite** : aucun fond blanc ; photos et matières en arrière-plan ; rangées de photos qui avancent ; arches, ronds, cadres penchés, bords en vagues ; parties qui se chevauchent.
 - **L'idée** : une scène qui montre comment c'est fait (fauteuil reconstruit couche par couche jusqu'au fauteuil fini, café choisi selon le goût). Elle part toute seule quand elle est visible, jamais liée au défilement.
